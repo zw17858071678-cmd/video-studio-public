@@ -1,6 +1,12 @@
 {
-  "updated_day": "2026-11-28",
+  "updated_day": "2026-11-29",
   "featured": [
+    {
+      "title": "“AI賦能”灣區智慧教學",
+      "source": "澳門日報",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03TGZmSFUxTzZJRXNXcm1KWlJIZkhYdHBaMnpkNi13M0h2UmtMNUZyeWVTLUMxeS1ENkN5WWI5WlNIRGlpQ3JYQlJITnVnYjNfWWhOaGQ4bG9sVTZaM2lzNVMweXltSG1m?oc=5",
+      "daily_edition": "2026-11-29"
+    },
     {
       "title": "更新：YYForce (NASDAQ: YFOR) 採用 NVIDIA Jetson 及 Isaac Sim，推出經過訓練、可提供酒店禮賓服務的人形機械人",
       "source": "Taiwan News",
@@ -148,101 +154,121 @@
   ],
   "trending": [
     {
-      "title": "馬斯克的SpaceX即便未在人工智能競賽中勝出，也可能憑藉AI斬獲「最大財富」：傑克森詳解其中之道",
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpZ1N2a3FYU3FDQm9fZVBSXzA1V0pZakQ4el9ORVZESi1NT2FZZWhMZ1ZuOEJXUEVCSTkwU1Jvc1dqWHBEQjFWWA?oc=5",
-      "day": "2026-11-28",
+      "title": "谷歌DeepMind：AI自我改進推動近期模型能力躍升",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xMVdCTFVOdUpLNWZEV2RFRU5EZVJXX3plZjNfQUtkazU0QXNkaXpad09TY0drbzhRYTZUOVM1dDB4VzM0d2FpUTdYUjE1aE54RGNxZmVBVlNUTU5hYzg0SV9WS1QxQ0VGNFE?oc=5",
+      "day": "2026-11-29",
       "rank": 1
     },
     {
-      "title": "「創新科技科普講堂」第二場舉行中大教授解讀AI機器人前沿技術- 資訊",
-      "source": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tcElkSm05c29lOHExT2t6SE5oRWxHaG9fVTRwRnBLeDdOUk8xVzNxenctdVN2d3JPX2Q0MDdTeVhodld1VjhJc3psWGF4NHZESERmVEN1eFN3VENQU3poVDJuN1d1SWVydThVXzJ3bnI?oc=5",
-      "day": "2026-11-28",
+      "title": "物理人工智能在 2026 年實現商業化應用，擴展至工廠、物流和自動駕駛領域",
+      "source": "Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03T2NJSmpmVmhyU3VBN3o5LS1ZLWhRRmpCcmYybXg3OGNOOXFGemdlWkFoc2RaZHZ3QWRJSi1CRW5Mcy0yTXpTYzRRcElUNV91QzlnR1RmNlI?oc=5",
+      "day": "2026-11-29",
       "rank": 2
     },
     {
-      "title": "人工智能熱提振美股 標普500指數創下2025年4月以來最大單周漲幅",
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQalJXUjNxZVM5Z3ZUYjN0VC0xSFlVQlk3a1c4U3hjei1LSkZzLUFQNUdEdkRTa1R1VVFoSF85VGk1ci1OWWw3YzBTTTctN2o2MUlDcVZrb2lDN21jUmF0ZU5lU2oxVXhoaDB6Sm9lT2FBdkJGV2QzZ25wbURQckhYWmQxaFl2RmxKcXRKM3pUWTZoMXRUWExCQUtIbXJLUmdRRDBiWHNrbDR4NUtYd1drWE9PSHMza3hDMmF6emczTXhiVjNEZ3YzblF6WTNObFZvaktJbTVOZ0puWTZfS1VMUHhPci10YkVyd19wWTVabWtUNDJLRFk4WUpnU1BxRm1ZSnkxTE56RWJXVzFGTWFLRmZlUXlXWC1ERk1EN045UVhGOURjaWtyWENBRGpQNHJ2bi1XOElTS3lrMGhYdmxTbldrSmMzVjlXenBrT01YUS03QnJUOVBIY1pGWlEwRDVHT1NqNERFeTYwSDdPSGxiSGdNVVV2cjl2ejZQcWFTSlZsVzA2OFFmSTRSVlZzZlJBbTFrUTNR?oc=5",
-      "day": "2026-11-28",
+      "title": "美國陸軍尋求將軍事基地轉為人工智慧資料中心地點",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OdlY0d1o3QWFHd1BJenZxaGtUcWVUZ3FpeWNjWVJxMHY0ajlWZUxRRjB2dzBoNEk2V2hTbUt4cDRQdlZoQjFUWXp0UjRGRmw1OGhwSUdoUQ?oc=5",
+      "day": "2026-11-29",
       "rank": 3
     },
     {
-      "title": "在波動劇烈的一周里，此前表現疲軟的人工智能股反彈，華爾街股市收高",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hOGExS0xhT2lKQ1p5Y0Q4Zkhka2tCbm1jdkhyaFVNbm1mQTJrWXlsSm8wMktNNEV2TDRKYk5YZWZ4SkoxQ1h6a2tMMWkta01Zc0dSRWk1dGdyeW01eWx4U0J4eTlhU1VoNmtSLTZNd2loNVVRSEUw?oc=5",
-      "day": "2026-11-28",
+      "title": "浸大聯合研究 | 新型人工智能，助科學家從複雜數據找出值得測量的關鍵因素",
+      "source": "京港學術交流中心",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIbExfZDg3ZVNhMUNNcVVJRFpxN0l3LTNYQ25ySmNKUXFfM3c3T2dEMkdtcW1BSkt4V3ZWSlU5MVFFNjV4YVVZR3EtSkg5aGM?oc=5",
+      "day": "2026-11-29",
       "rank": 4
     },
     {
-      "title": "愛沙尼亞將DeepSeek列為高風險 促停用",
-      "source": "大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01elRaanRUeVpQanVIdDVIdzgwYVhfRzJPM19iNXIzV1hWWVhVMlFORHFZTk52emNsWkxOSkVLNlRyd2s1UEEyLVZwNTBRbXFGTmwxc25SOXBkeG4tT1g5VXd30gFnQVVfeXFMTWdHRUtnbjB5TGl6WjRwRGRPV3g1QlJwOW55R0xBaHVYS25IQnpGLUNIckNRM2lCbzVFYnhUU3FZNjRMLUh2andzTHc4WGZZbUVtVGtvSkw2T2hrWVl6U2ZReHROU1Jkaw?oc=5",
-      "day": "2026-11-28",
+      "title": "學者：學生若缺扎實知識基礎 易被AI誤導",
+      "source": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TjVNbEQxUVIxVVlWd1F0YVV4Qng3Rl9Da0Y1VHp2UjNBOXlFMWYxdXBkN0MyaFp3Q1k5LWxTbVVxeWRUOFB2X3RneFcwd2I0eUZNMjI1bk96MUZlLVBPZDZrV1VrOGJDOVYtVTNibXhOb2Q1bms4?oc=5",
+      "day": "2026-11-29",
       "rank": 5
+    },
+    {
+      "title": "憂AI攻破全球加密技術 電腦專家警告：銀行政府安全基石動搖",
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNdWpUSWptVWg3eHF3bG9tcFkyc3N5T3RMNzRGX2ZDbmFCQmRMMUs0cEJ0MlVOS3k2STZoTlNCaXVDODJEaWpzWXdxQ0ctaEpUZGwtUFZOWVNZMXhYdUlCRTQyY0p2dWoxZDZwRGc4RzdPaV93MHJURWJsbjZ0eVJMWDlDZkZBUjR6SUpUSkhsUFZRSkpvZ0pDZmhhdzlKR185ZTY0RDB3LUItNU01aWVodnlST0pjV2JpU3RfUkluQzY3Z2ZaS1I0RlVYekpCbWxLdjVUdWozanVJdUlSWG9HVWl3ekMxak0yN2stQmd6ZnhVSGhSSFZkWWYxYktXZGdjNkl1aHFmN2F4Z0h5VnQzTFhGQlBKeXZGNkFhcjVoYjhXQVhyTFhvb3pkdHVVUTdET29Gbmx0TW1ES0FmRFZRc3NrVHUtSktYTUw0akNON0c0UVdZUjE5NVNQWW11RjY4Sm5mM2E3aGQ5VGlsNk1tdTFDN2pGcU1Ea21sWUV5dXlTQnRPb200R1lxaUxXN3pFeGNnTFpSenVYUG5VVHBwTzFZSFZncDA?oc=5",
+      "day": "2026-11-29",
+      "rank": 6
+    },
+    {
+      "title": "AI衝擊文娛內容行業 黑神話悟空製作人馮驥稱關鍵在於「分配」",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ueV9MODF3VjVTTWF0Q1BYaHF4clVJY1RSZWMyS195OWFRdXlMTjN6MklvUEV3MzBaaHFqbWlHTmxnenF1RE1lMXdvaWFGYnNQZUw1WG1PQVJRUdIBX0FVX3lxTE91UDZ4V3J2UVZtaUVnRkNxV19rMG9yRk5iczFORWVmbTVlVk15ZXNhVHZ6cnJONUpldnFnaWlNOFBFM3RiemdNcDdKM09MajRuQmplcWNRVWNkNFJXa3Fj?oc=5",
+      "day": "2026-11-29",
+      "rank": 7
+    },
+    {
+      "title": "谷歌DeepMind：AI自我改进推动近期模型能力跃升",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y1h2N3Vxci0wSVNzc01VVFQ0MDNCRmhmekJCajRzVnJ4N0JnaTBEdEFWRWw5WFAteUlJY29idzdzTExfQ01DUUdkYWpVUjhUVHVMZUhiZ1p1Z3NQSEYzR2x2b2tXUQ?oc=5",
+      "day": "2026-11-29",
+      "rank": 8
+    },
+    {
+      "title": "英美政府、公營機構系統續遭黑客入侵 學者：AI巨頭或掌握破解加密「震撼性成果」",
+      "source": "i-CABLE",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPa0JTTUVRM3lFVzRhbG1SOUdZMmR3YmVJOTNKY19ZdzhUckl0Nm9MREhUc1g3Yks5aGEyR0xUZjRRQnZYRE9QU212VDd1aHcxX1EwWEhhQ2hsY0FwV3dpRTZTMnZuSlhzQUMxQXZIbTh5dzlEbzJlcm03LWloeUVod0cwWm1QaXJEU2Ezd0NOVHkwYXZkUXZucHpPd0ktcVdsTzBrcHNvNk5EN3VmcTRXY19aRGJjRGhHVE4wNXBXSjJNSmtvMWI5NjhLMlVMbHdXLTJDZ0MyU3oya0VZUzNmNHlTOTd5RDN2bVBCZjE0Q0IxMUV6N29CYS1RN0kwRzhlclg5TkNfQ2VUVjExbHlRUEN4Szl2LWRQTi1fZnA2Vm1IN3U2c3ZXbmtDRWxIa25tQ3dHY0hudUFnSHRBWGFYNXdXMGIzdUNfZW5MODdjeFdUSURFcmZPZGZZVGg4ZGlmZEE?oc=5",
+      "day": "2026-11-29",
+      "rank": 9
     },
     {
       "title": "特朗普救不了美股，但削減AI支出或許可以",
       "source": "群益期貨",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3l1LVFTUVN1aGtVNE5RRlZ3LU1rUUQ2WHBhTVg1ZC10T1NDaTFXTmM4WklqLW1aU0dUYWF5NlVlSG1kM0VVdnZnX2V5NzByUTRtb2hnYWNXd1BJa3NLM25BNVpRNmZHYkRlRVozVGtfaGRoVERUVUN2UFhHMkRFaEM0dm56SHVIanZCV0xFZw?oc=5",
-      "day": "2026-11-28",
-      "rank": 6
-    },
-    {
-      "title": "黃仁勳重掌英偉達 科技界性別歧視爭議再起",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQelpqOFZSd3FDOWlhb1M1ZnItUzhyaGgzNDVja05NN1BfNV9qNVpSdHZYY0lBTGVVRVpfNkl4MkJoM01MTjYwdi04cmpLRi1CZDQyNzhkOEJvczVsSWsyYXM1cXowVXBTb0dfMUdjeG9CTVB0RGZ4bmhjMG5md2RTQXE1RktOLXI5Wjg4TEJXdzZ3VE9rcEV2UXRFMkpfV0ZibmNJdDE2X0x6cmpzM1h4cTV5clJPbmlGYWtWVGl1X3dfTnhmbGM2ZU9mS09rRnZLS3V6WXRJVzF5S1E5c2xDUXc0bHhTdFNLbXdObnh2cDRvbHJDTkF3a2hLWGNfeXczVUdfa0pDS1ZWM2dlRkdIODVxRjA5ZHpZeXctVHF4UEk5STNvN0xSOVJySGROOFA4VWxMQnRKVE5YTkxHaktwbHdpX3J0VWRIcGtRVkJObUV5eEkyTVlfZ0doRTd0N3FiV3o4VldxazY?oc=5",
-      "day": "2026-11-28",
-      "rank": 7
-    },
-    {
-      "title": "上海超算中心被爆裝輝達Blackwell 牽出Megaspeed與黃樂關聯",
-      "source": "梅花新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50bmNlOFNWM0RfTXlRQVBrVWkzaHQxTHlIb0k0T1lJa1VMUDR5cXM2RmNCdWFER2FVZzUtakgtLWpGTHoyX3ZSdU9SMGxFNjF6VERQeFBJTVQ?oc=5",
-      "day": "2026-11-28",
-      "rank": 8
-    },
-    {
-      "title": "從宣教契機到信仰危機 蔡春曦以末世預言審視AI發展",
-      "source": "基督日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yWlpySVA3UU1rTDJVSzkwdVc1bzFqbkN0SDlId0dZQVBrQ0g3WHlNS2s1NVRmd3ZjdUtiRkl0SG1IUi1oWHFOUVhBcGxQaTVieDhIaVQ5d0Qwdw?oc=5",
-      "day": "2026-11-28",
-      "rank": 9
-    },
-    {
-      "title": "（有片）點評測｜AI與AR全面融合 莫界科技以超輕量設計 突破智能眼鏡限制",
-      "source": "dotdotnews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KaDhwemJSWkJ3RXJENHhIVTJtMDdHYWI1MHU2cFlXdFlHV3paTEhhcGJURHpEUFV1dll2S1ROcTdER19Ib0JId3V5QzYteDRjZkE2b1k2QXZSTzltNWRTWnB3WWVnZHR6dU15R0E4cG1VZ0d1SDRVZkpR?oc=5",
-      "day": "2026-11-28",
+      "day": "2026-11-29",
       "rank": 10
     }
   ],
   "articles": [
     {
-      "title": "馬斯克的SpaceX即便未在人工智能競賽中勝出，也可能憑藉AI斬獲「最大財富」：傑克森詳解其中之道",
-      "source": "鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpZ1N2a3FYU3FDQm9fZVBSXzA1V0pZakQ4el9ORVZESi1NT2FZZWhMZ1ZuOEJXUEVCSTkwU1Jvc1dqWHBEQjFWWA?oc=5"
-    },
-    {
-      "title": "「創新科技科普講堂」第二場舉行中大教授解讀AI機器人前沿技術- 資訊",
-      "source": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tcElkSm05c29lOHExT2t6SE5oRWxHaG9fVTRwRnBLeDdOUk8xVzNxenctdVN2d3JPX2Q0MDdTeVhodld1VjhJc3psWGF4NHZESERmVEN1eFN3VENQU3poVDJuN1d1SWVydThVXzJ3bnI?oc=5"
-    },
-    {
-      "title": "人工智能熱提振美股 標普500指數創下2025年4月以來最大單周漲幅",
-      "source": "Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQalJXUjNxZVM5Z3ZUYjN0VC0xSFlVQlk3a1c4U3hjei1LSkZzLUFQNUdEdkRTa1R1VVFoSF85VGk1ci1OWWw3YzBTTTctN2o2MUlDcVZrb2lDN21jUmF0ZU5lU2oxVXhoaDB6Sm9lT2FBdkJGV2QzZ25wbURQckhYWmQxaFl2RmxKcXRKM3pUWTZoMXRUWExCQUtIbXJLUmdRRDBiWHNrbDR4NUtYd1drWE9PSHMza3hDMmF6emczTXhiVjNEZ3YzblF6WTNObFZvaktJbTVOZ0puWTZfS1VMUHhPci10YkVyd19wWTVabWtUNDJLRFk4WUpnU1BxRm1ZSnkxTE56RWJXVzFGTWFLRmZlUXlXWC1ERk1EN045UVhGOURjaWtyWENBRGpQNHJ2bi1XOElTS3lrMGhYdmxTbldrSmMzVjlXenBrT01YUS03QnJUOVBIY1pGWlEwRDVHT1NqNERFeTYwSDdPSGxiSGdNVVV2cjl2ejZQcWFTSlZsVzA2OFFmSTRSVlZzZlJBbTFrUTNR?oc=5"
-    },
-    {
-      "title": "在波動劇烈的一周里，此前表現疲軟的人工智能股反彈，華爾街股市收高",
+      "title": "谷歌DeepMind：AI自我改進推動近期模型能力躍升",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hOGExS0xhT2lKQ1p5Y0Q4Zkhka2tCbm1jdkhyaFVNbm1mQTJrWXlsSm8wMktNNEV2TDRKYk5YZWZ4SkoxQ1h6a2tMMWkta01Zc0dSRWk1dGdyeW01eWx4U0J4eTlhU1VoNmtSLTZNd2loNVVRSEUw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xMVdCTFVOdUpLNWZEV2RFRU5EZVJXX3plZjNfQUtkazU0QXNkaXpad09TY0drbzhRYTZUOVM1dDB4VzM0d2FpUTdYUjE1aE54RGNxZmVBVlNUTU5hYzg0SV9WS1QxQ0VGNFE?oc=5"
     },
     {
-      "title": "愛沙尼亞將DeepSeek列為高風險 促停用",
-      "source": "大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01elRaanRUeVpQanVIdDVIdzgwYVhfRzJPM19iNXIzV1hWWVhVMlFORHFZTk52emNsWkxOSkVLNlRyd2s1UEEyLVZwNTBRbXFGTmwxc25SOXBkeG4tT1g5VXd30gFnQVVfeXFMTWdHRUtnbjB5TGl6WjRwRGRPV3g1QlJwOW55R0xBaHVYS25IQnpGLUNIckNRM2lCbzVFYnhUU3FZNjRMLUh2andzTHc4WGZZbUVtVGtvSkw2T2hrWVl6U2ZReHROU1Jkaw?oc=5"
+      "title": "物理人工智能在 2026 年實現商業化應用，擴展至工廠、物流和自動駕駛領域",
+      "source": "Techritual",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03T2NJSmpmVmhyU3VBN3o5LS1ZLWhRRmpCcmYybXg3OGNOOXFGemdlWkFoc2RaZHZ3QWRJSi1CRW5Mcy0yTXpTYzRRcElUNV91QzlnR1RmNlI?oc=5"
+    },
+    {
+      "title": "美國陸軍尋求將軍事基地轉為人工智慧資料中心地點",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OdlY0d1o3QWFHd1BJenZxaGtUcWVUZ3FpeWNjWVJxMHY0ajlWZUxRRjB2dzBoNEk2V2hTbUt4cDRQdlZoQjFUWXp0UjRGRmw1OGhwSUdoUQ?oc=5"
+    },
+    {
+      "title": "浸大聯合研究 | 新型人工智能，助科學家從複雜數據找出值得測量的關鍵因素",
+      "source": "京港學術交流中心",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIbExfZDg3ZVNhMUNNcVVJRFpxN0l3LTNYQ25ySmNKUXFfM3c3T2dEMkdtcW1BSkt4V3ZWSlU5MVFFNjV4YVVZR3EtSkg5aGM?oc=5"
+    },
+    {
+      "title": "學者：學生若缺扎實知識基礎 易被AI誤導",
+      "source": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80TjVNbEQxUVIxVVlWd1F0YVV4Qng3Rl9Da0Y1VHp2UjNBOXlFMWYxdXBkN0MyaFp3Q1k5LWxTbVVxeWRUOFB2X3RneFcwd2I0eUZNMjI1bk96MUZlLVBPZDZrV1VrOGJDOVYtVTNibXhOb2Q1bms4?oc=5"
+    },
+    {
+      "title": "憂AI攻破全球加密技術 電腦專家警告：銀行政府安全基石動搖",
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNdWpUSWptVWg3eHF3bG9tcFkyc3N5T3RMNzRGX2ZDbmFCQmRMMUs0cEJ0MlVOS3k2STZoTlNCaXVDODJEaWpzWXdxQ0ctaEpUZGwtUFZOWVNZMXhYdUlCRTQyY0p2dWoxZDZwRGc4RzdPaV93MHJURWJsbjZ0eVJMWDlDZkZBUjR6SUpUSkhsUFZRSkpvZ0pDZmhhdzlKR185ZTY0RDB3LUItNU01aWVodnlST0pjV2JpU3RfUkluQzY3Z2ZaS1I0RlVYekpCbWxLdjVUdWozanVJdUlSWG9HVWl3ekMxak0yN2stQmd6ZnhVSGhSSFZkWWYxYktXZGdjNkl1aHFmN2F4Z0h5VnQzTFhGQlBKeXZGNkFhcjVoYjhXQVhyTFhvb3pkdHVVUTdET29Gbmx0TW1ES0FmRFZRc3NrVHUtSktYTUw0akNON0c0UVdZUjE5NVNQWW11RjY4Sm5mM2E3aGQ5VGlsNk1tdTFDN2pGcU1Ea21sWUV5dXlTQnRPb200R1lxaUxXN3pFeGNnTFpSenVYUG5VVHBwTzFZSFZncDA?oc=5"
+    },
+    {
+      "title": "AI衝擊文娛內容行業 黑神話悟空製作人馮驥稱關鍵在於「分配」",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ueV9MODF3VjVTTWF0Q1BYaHF4clVJY1RSZWMyS195OWFRdXlMTjN6MklvUEV3MzBaaHFqbWlHTmxnenF1RE1lMXdvaWFGYnNQZUw1WG1PQVJRUdIBX0FVX3lxTE91UDZ4V3J2UVZtaUVnRkNxV19rMG9yRk5iczFORWVmbTVlVk15ZXNhVHZ6cnJONUpldnFnaWlNOFBFM3RiemdNcDdKM09MajRuQmplcWNRVWNkNFJXa3Fj?oc=5"
+    },
+    {
+      "title": "谷歌DeepMind：AI自我改进推动近期模型能力跃升",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0Y1h2N3Vxci0wSVNzc01VVFQ0MDNCRmhmekJCajRzVnJ4N0JnaTBEdEFWRWw5WFAteUlJY29idzdzTExfQ01DUUdkYWpVUjhUVHVMZUhiZ1p1Z3NQSEYzR2x2b2tXUQ?oc=5"
+    },
+    {
+      "title": "英美政府、公營機構系統續遭黑客入侵 學者：AI巨頭或掌握破解加密「震撼性成果」",
+      "source": "i-CABLE",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPa0JTTUVRM3lFVzRhbG1SOUdZMmR3YmVJOTNKY19ZdzhUckl0Nm9MREhUc1g3Yks5aGEyR0xUZjRRQnZYRE9QU212VDd1aHcxX1EwWEhhQ2hsY0FwV3dpRTZTMnZuSlhzQUMxQXZIbTh5dzlEbzJlcm03LWloeUVod0cwWm1QaXJEU2Ezd0NOVHkwYXZkUXZucHpPd0ktcVdsTzBrcHNvNk5EN3VmcTRXY19aRGJjRGhHVE4wNXBXSjJNSmtvMWI5NjhLMlVMbHdXLTJDZ0MyU3oya0VZUzNmNHlTOTd5RDN2bVBCZjE0Q0IxMUV6N29CYS1RN0kwRzhlclg5TkNfQ2VUVjExbHlRUEN4Szl2LWRQTi1fZnA2Vm1IN3U2c3ZXbmtDRWxIa25tQ3dHY0hudUFnSHRBWGFYNXdXMGIzdUNfZW5MODdjeFdUSURFcmZPZGZZVGg4ZGlmZEE?oc=5"
     },
     {
       "title": "特朗普救不了美股，但削減AI支出或許可以",
@@ -250,49 +276,29 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3l1LVFTUVN1aGtVNE5RRlZ3LU1rUUQ2WHBhTVg1ZC10T1NDaTFXTmM4WklqLW1aU0dUYWF5NlVlSG1kM0VVdnZnX2V5NzByUTRtb2hnYWNXd1BJa3NLM25BNVpRNmZHYkRlRVozVGtfaGRoVERUVUN2UFhHMkRFaEM0dm56SHVIanZCV0xFZw?oc=5"
     },
     {
-      "title": "黃仁勳重掌英偉達 科技界性別歧視爭議再起",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQelpqOFZSd3FDOWlhb1M1ZnItUzhyaGgzNDVja05NN1BfNV9qNVpSdHZYY0lBTGVVRVpfNkl4MkJoM01MTjYwdi04cmpLRi1CZDQyNzhkOEJvczVsSWsyYXM1cXowVXBTb0dfMUdjeG9CTVB0RGZ4bmhjMG5md2RTQXE1RktOLXI5Wjg4TEJXdzZ3VE9rcEV2UXRFMkpfV0ZibmNJdDE2X0x6cmpzM1h4cTV5clJPbmlGYWtWVGl1X3dfTnhmbGM2ZU9mS09rRnZLS3V6WXRJVzF5S1E5c2xDUXc0bHhTdFNLbXdObnh2cDRvbHJDTkF3a2hLWGNfeXczVUdfa0pDS1ZWM2dlRkdIODVxRjA5ZHpZeXctVHF4UEk5STNvN0xSOVJySGROOFA4VWxMQnRKVE5YTkxHaktwbHdpX3J0VWRIcGtRVkJObUV5eEkyTVlfZ0doRTd0N3FiV3o4VldxazY?oc=5"
+      "title": "馬斯克的SpaceX即便未在人工智能競賽中勝出，也可能憑藉AI斬獲「最大財富」：傑克森詳解其中之道",
+      "source": "鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpZ1N2a3FYU3FDQm9fZVBSXzA1V0pZakQ4el9ORVZESi1NT2FZZWhMZ1ZuOEJXUEVCSTkwU1Jvc1dqWHBEQjFWWA?oc=5"
     },
     {
-      "title": "上海超算中心被爆裝輝達Blackwell 牽出Megaspeed與黃樂關聯",
-      "source": "梅花新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50bmNlOFNWM0RfTXlRQVBrVWkzaHQxTHlIb0k0T1lJa1VMUDR5cXM2RmNCdWFER2FVZzUtakgtLWpGTHoyX3ZSdU9SMGxFNjF6VERQeFBJTVQ?oc=5"
+      "title": "一家人工智慧新創公司取消求職面試測驗：因為「每個人都在作弊」",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wQ3VuMEVtemRjODgzcWNiSkpyTkl0VUZ1bl94S2RYOFdFN3BMS0VXNmlXTkxEenVfVlRINEtiXzROeWFfcE5HRTRjdHE1bmkwVVhhTFR1SQ?oc=5"
     },
     {
-      "title": "從宣教契機到信仰危機 蔡春曦以末世預言審視AI發展",
-      "source": "基督日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yWlpySVA3UU1rTDJVSzkwdVc1bzFqbkN0SDlId0dZQVBrQ0g3WHlNS2s1NVRmd3ZjdUtiRkl0SG1IUi1oWHFOUVhBcGxQaTVieDhIaVQ5d0Qwdw?oc=5"
+      "title": "大文集團主辦科普講堂第二場 港生大開眼界",
+      "source": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSRzZmZHJhZDB5ejlQWjgzQkp3ZGNZOFNZNVBvLXpIVlFEbTNCY3Rwb3hRek5ybnpGdlFRSUJnTS1OU2VldEpNSkp4VVJqMC1ER3llNUNDR182SGNNekRrTVpuQVA1dGdWMThtM2FxU21BRjVPSGZN?oc=5"
     },
     {
-      "title": "（有片）點評測｜AI與AR全面融合 莫界科技以超輕量設計 突破智能眼鏡限制",
-      "source": "dotdotnews",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KaDhwemJSWkJ3RXJENHhIVTJtMDdHYWI1MHU2cFlXdFlHV3paTEhhcGJURHpEUFV1dll2S1ROcTdER19Ib0JId3V5QzYteDRjZkE2b1k2QXZSTzltNWRTWnB3WWVnZHR6dU15R0E4cG1VZ0d1SDRVZkpR?oc=5"
+      "title": "資料外洩｜鄧炳強：正著力提升預防能力 以AI預先排查風險",
+      "source": "i-CABLE",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNNVg3TGgwTS1qVFN4aVJqazJUTDlDTWZvRkJQUU5SaVkzQWhzSnloVVhrU1V2aFpKTTBhRnRSaHhIMkIzTWtQdjB5Sk5hVTBnSUFvV0I1QUt1bjlVWjhHYlR6X3NhT05wUWJJRmhRWWZOR3NOWWMzVEZqOXo5WlJKODZXQlQybUJ4YzFOWXI0eGMwSllsQVFVX1cyRHpiTUFKeUp4LXpNMnlucUJ2OTlVSzBnd0QtUGhJbjBVQWNqenFKUXJUOFRkY1lUUkJRZnZOeDB6OG43Yk1oSU84cW9fRU14STlfWDhqY0ZFdk9NX25zMm1sQjFWQVlodXlJVVdodno2RndYXzkxaHI1cFFsVV9lQkdRLVc4SmZqR3BEMS1UdzFERnZiNWNVdTVwTU5pdFNTZkNZM2FKVzFIcVNGbUZhUThaV3pyekZhd1JwZXJHMUZxYlpCd1ZVaV84Mk4yVnc?oc=5"
     },
     {
-      "title": "AI威脅日益加劇：大規模網路故障席捲西方 OpenAI視為比編程更大市場",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yS1o4cEVSSlh4RlRqOFZsaWcySG50WnNibWN1WGE1R2hVQUxpcUhxR3R3S2pRSlhMY1lfcmJ6T2o5TldEUVphX0hlSTlmMTQ?oc=5"
-    },
-    {
-      "title": "受重創的人工智能股穩住陣腳，美股有望實現周線上漲",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1McUpCWDdNX3VEZGU4dFFxNjZsem5hUlRrT0d1ai01ck1fcWpFdDVyNVA0UzczNS0tbUZkSmNvVUhMQlM0SjljRXUtRjNrUVZZb3NwZ1Q5WG96OHQ4c3VsTjFSWkw3ekl4eEhac1FBM3k3V1RFRzN3?oc=5"
-    },
-    {
-      "title": "要聞解說 - 美芯片管控措施指向東南亞，中國IA研發陷入處處圍堵",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNeUVPemJoa25QWHN0RjFUR2ZxNnVzRE81MU9IbnZRUkVUb3V6dlA2aXlzV2dHQ1dSdFVUaXlvUUs5WjhGRWxpVDJHSDd6REljUUp3Q182cm5LZ2NXZTcxN3QyNDR2WG9zOENxMVEtdnRZUFNCYXBSWmxqVGJLamdNWUl5QWo1NVVGejZDZWVBMkRIN3NQY0U3UGhhMUpONjNHcV9NeFdvb1JYZnQySHhZQXhNZnhEaFk2aVJnU2Vaa1pLbkIzOHdzaHdWU3E2VjY5c2UzQ0RaRGxWOUtLa2tOU1dSSE1OTHJvaHY2VXUzY2NGUWNOSmRYUXZhTnVPZTdNNFJRd1UzWEFBOTZTc05jb0xRdWszLWdlRFd3X0UtcHYxSmRTY1BtSjU2blRmRl9LS0lMZEM3SldNTGRzaTc4YWViM0ZJWkp0U2J3Q1dVSHRTMHI2TlZ1M3E4Nkl2bWpqdmNEbEtRNV9XT2tzSmE5Ull1UnpSd1EwWTM0amFNQk1mVFluc2FjeW1iV0pSd05YNTJQenZseElQVWNrTUU0bFJEaTlrV3VNQ3g3Mk1mYkc2UlI0OWhPSndKSklVZDQ?oc=5"
-    },
-    {
-      "title": "經歷了一個動盪的月份後，受人工智能板塊反彈提振，美股期貨上漲，美債小幅下跌",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LdVhGaWRUR2Uwd3hFdWhCeHcxY2JaNmhYY0hhSGRDWXNWazFzUmU3Z25IN2Q2NjVtSHgwQTF1bFFzYVB6Rm9KWlFJSnRlMHdxYllTMFZpS09KYm41UklRYm9aTFllekxKMkRnSzlNVVZUZ3B4YkYw?oc=5"
-    },
-    {
-      "title": "OpenAI反擊蘋果！控施壓供應商、限制員工跳槽 阻撓進軍AI硬體市場",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4QVZJUEl3MDE4LTRPNi1oby0xNGJHc25sN1hpeV9Ga3AwQmhBU0huMk1aMlUxclR5VzFqWmlfMV9mVXYwZ2thZzc3amdleEU?oc=5"
+      "title": "育才變奏1／AI 進校園是助力還是毒藥？學生依賴上癮害成績慘跌 | 外媒解析 | 國際",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9haEVTcUFFT1hCcGE3MWkzVlBFUVNTMko3NzdMZkRxM0E2c2VwbjlDZzlGUW1BYTQ1cDlYREc2ZGM5REpKcFVGeldZQW5talhzTWFQUWRVUE03bTFF?oc=5"
     }
   ]
 }
