@@ -1,6 +1,12 @@
 {
-  "updated_day": "2026-12-08",
+  "updated_day": "2026-12-09",
   "featured": [
+    {
+      "title": "苹果公司计划明年推出其人工智能桌面机器人",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdXQ3eTJBVVRsSXFJSEFzMmVtM1JWRU1TeEdRQ2RoLXVwY2RiSVoyN1RKT2YtVjRtZV9Kd0Z3RC1BTktYU01kTFRzeEJvZjFyaWVmQTd4UGp2SjZYejFGS2FoN2xxdw?oc=5",
+      "daily_edition": "2026-12-09"
+    },
     {
       "title": "騰訊專有雲企業版發布《主權AI雲平台建設與落地指南》",
       "source": "經濟日報",
@@ -174,161 +180,155 @@
       "source": "Techritual",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kMFU1LUY2NjZDRjlBWTIwQ1lHczd4WVlJOE9nTl9mdjJTN2tLdmdhS1hNQU1jR2FWOEQtZFNWVG9DMzQ0ajRaaHMzT2dkTWh6YmF4Y2Y3c2o?oc=5",
       "daily_edition": "2026-11-07"
-    },
-    {
-      "title": "齊魯醫院發布兩個AI平台 打造智慧醫院「齊魯樣板」",
-      "source": "大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUWZ5NG44amdzVUlBV3piUlVCMEh1ZzlvS2FvVDBrRUo0UXZQUFg3bjYtVW5BVU4wMjFvTXhFaVl4Y1liNFpPQ3hmb2Jyckl3YlJsSGk5YnlHRl9fYWpUVGxtVGRFNldnMHdMTTBOSTU?oc=5",
-      "daily_edition": "2026-11-06"
     }
   ],
   "trending": [
     {
-      "title": "江蘇有線(600959.SH)：公司人工智能業務現階段以智算資源服務為主",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45THczSi1BdjlidjJUMEhkMmtUdlM1eVZMMnVkX1hCZ2xYTk1meTFYRmdyNHhkOUYtWHkwWUFVak9kN29VbDZpaDUyVDVtbFdNUGZjeUdWTW9TSkR5ZlpFekZ4c0RWcVpFd0E?oc=5",
-      "day": "2026-12-08",
+      "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EYnl5QWYwRjh2Uk56VkdLcjZ5YUpxcGVTVW9NZkpnaGcwMVVZZFpnZEcwWkwyclh3dXpmdVI1WVlFZXZDamhCemdsRnlhdGZUMGpFRXdXN0lBeFVsbG43Y1pkYU9Mb3PSAWxBVV95cUxPak1LeEpYQ3lmTFZQeENrRUx0cU0taFNLQU9Zb1Q2MFNsSncxYy1PVER1Y3cxYmhmUXZkb1JMWmhjSjBpVFpZRkFURS1kM095WmlKZGdZM1prQkJlMTQxRlczLW9paFcwRl9Ibko?oc=5",
+      "day": "2026-12-09",
       "rank": 1
     },
     {
-      "title": "馬斯克拋出六大預言：AI奇點已經到來，美國靠機器人擺脫債務危",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1RweVBhOUd0T2dSTVY2d0NWQ1pBd3RKbDNqUXdXM2R0TWNDVUcwRVlpR284S1M3M3piUjdqX1dSWXNXdnhteGd0WURwNXMwUjVLcG5NTUEtYU4zUjNtdEYzZzVGclZjVDFabVlfNDEzZFVseGM0NjZQT3Ewc3Bwdzh4R21XdU1qUDMwVjB4Zw?oc=5",
-      "day": "2026-12-08",
+      "title": "比爾·蓋茨舊金山峰會發出AI警示，籲美國國會加快人工智能立法稿",
+      "source": "美南新聞",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBndG4ybEJrREZsVzdacWduTVVBTFVhZjZoQVRkRFZHaWlVV3lrVmpidzR4VHF5RGx2SDNBNTAwejlHQ0RVTGc?oc=5",
+      "day": "2026-12-09",
       "rank": 2
     },
     {
-      "title": "法國公布首批人工智能風險評估 尋求在全球安全討論中發揮更大作用",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQVFdyX2taMXYwcDdHUUF4c24xbWNXM3JnbEFCNWtxMUZHR0NhZlM1aVI4VlhvUEh3THNMVTQ1VzNFX0hoRmhGZzN0bEpJbV8wRkJqLThuVHVhdDNIbTZndWdGb3hBMWZVVW5iNGp4NnlJcEdLOXJLM0NtYjIyTVpLdjNkd0hzTTR0WVRIakwzTFFFV0VaNjBiSGZkWTZ5cDRKRlFDNXpwZlZkZHdOVHBBT0RJMXdmV2NkNTU3VTBFX05LeWtiTXBObkpsblBxNTJhU05WYzFmMnRkbDJOV0xRaWVsV2ZtVnJ3aVJRYTNDMGhOdVJvWm9va1R5ZndJeVNaQnRxM1pYLUhlSGh6cWVWX2N4bVpNY19xUFN2WjhUajZZNG9vQTNsMGp6bVhnTmw2Yk83ZVR3eU8yNmNCMWwtTGdOZE1qTEZkUW9hdUJJMXFqWHBCS1VWcl91WWtQSHd1TTdKcjN6cmlNMHRIQmZyUUktWm1QZzQxbHV2REdTbk9Xelh1WVQtWWl6d1RHQ0dvcjUxMjB1V2pZbzlBQ3p4WG1HWm1LRXl5S2ZSeE13aEs0ampFWDF3RkZrV1BRem5CdWg0dmJuTXA?oc=5",
-      "day": "2026-12-08",
+      "title": "苹果公司计划明年推出其人工智能桌面机器人",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdXQ3eTJBVVRsSXFJSEFzMmVtM1JWRU1TeEdRQ2RoLXVwY2RiSVoyN1RKT2YtVjRtZV9Kd0Z3RC1BTktYU01kTFRzeEJvZjFyaWVmQTd4UGp2SjZYejFGS2FoN2xxdw?oc=5",
+      "day": "2026-12-09",
       "rank": 3
     },
     {
-      "title": "高盛：下一批人工智能大贏家不會是科技股 料明年股市升勢更廣泛",
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeXJnLTdyTkFLRUNOTVZZd2g3cms4VWNoM1pfY2hhcUsyT0ozRjg1d3NsUWlYRnZQVFVVZjFlcGJQR1g5YTRlOS1TX0E3NHJMSjZ4QmlXQUlac1FxOGViN0FCdGlJd1dLR1NRbjhFQk9Xc3NZV1dWSXFuZjZ5dnlsMmV5d3ZwdVBDZTB3?oc=5",
-      "day": "2026-12-08",
+      "title": "特朗普召集華爾街與科技巨頭，共商AI網絡安全！摩根大通、高盛",
+      "source": "群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakxLSVF0VWxjTkdKcmZPVG5RbTI2eTZoX2NtV0dVNWQwN1ZJUVJMSTdqRTZUS0Q0Rmg5STExQmRyN3RGTjJJSVVQRnJ2ejM1aGc2U05jODcwMlRqcTl1aEpiUFBzUksxM0VJVXoxcU1mamZaeEVEMDNlc1dFWEJMUkFZQUhVc1BBQzBhdHVPX3FwOHFDLU9qYndrRGdCR213?oc=5",
+      "day": "2026-12-09",
       "rank": 4
     },
     {
-      "title": "市場觀察 | 人工智能資本支出最新動向：2027年增長40%，2028年降至個位數。下一步如何？",
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlE2TTVQTjc3VkJyT1MyaEFLRXpaNEtZS3NJSnM5bGFpdG41dVdaYkJ1NjZDLTcwZ05pTEJ6RXpVTDRQMXpfWjdDVXUwdTZxY2RCd1RhNXRUeEhFUmNxVHRJbzMzY3M1b1dTWUlvVURkZVF6UF9GbW8zUERGdnZUYVp1R1c4bEl4dG01YjhBaE5UYUNnd0RjemFKYlV2cUNsR3dFZGtqdzQ2ZnJx?oc=5",
-      "day": "2026-12-08",
+      "title": "Box執行長表示隨著人工智慧代理承擔更多工作企業需要採取新的問責方式",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OWRFLVpsc1p0U0VXOUZfLU1OOTdXZjl2dDVuekdic1h2ODZBbTRvNWpXMVh4Skh5Z3pQVU9CUkJtYzVGME4xazk2cDluTE1RZ2FpcjF3UQ?oc=5",
+      "day": "2026-12-09",
       "rank": 5
     },
     {
-      "title": "股票：人工智能驅動的拋售推高波動性——丹斯克銀行",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNHBxOFlkeHZ1ZHhZRmkzS2phLUxSbFJWdkEwT3BBLTZ0Y2NUem1RemZHeUMwemtaWXgySmZZbDdnTmFhMVRfLXVralFLQkNZeUJsMjROa3p6RFRYVGFoaXVuSnFRZ3BDaGd3SHN3VnpvaWlTT1B3QWhLQjlCQ2lYc3RzbjFEWXpuUExad0s0RXoxclVyZ2xLX2JUTTFXMTZSM2YxYjNxTWctYXdBOXJ1Z1FCSzRIWlpMOWUxbnhNWXBMSHN4M1E?oc=5",
-      "day": "2026-12-08",
+      "title": "范駿華｜審慎檢視發展節奏築牢智能安全防線- 個人號",
+      "source": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTDJwcTBPWWlHOXYzVjZIU0Y5aVFBa2RfN2FlckRvc01CaWgwbHRuZmZ2d0MtVWdoY1c1cjY4Wjh2YUNqbGNGWXo5eWhrRXZKQVEyaWJsTUsyTzNITWxMLVB6Q0hyWXgyNlJqaVRvMFA?oc=5",
+      "day": "2026-12-09",
       "rank": 6
     },
     {
-      "title": "人工智能是得力助手，而非經濟學家的替代者：諾獎得主托馬斯• 薩金特談人工智能與經濟學",
-      "source": "巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQd0swSDRwSXRfakRpZ204ajZuRm94VGczRTY3NEdYTGU5YjlxcFdmSm1TOHFLRHc0RXVtM2x2WkZWTG45R0xRR1k1dmhWMk1nSGxVSXctOGJkVE9sZWlyZkRTOWpuOWFmSVd4clZpcE50YzZRWWgyMnBXdUhhRzFkeS05cEpCMTdsTGpjNzB6bHlZS3Ixeko5NDBzMk45dzNlbTZvUkhwbllhX19VaDc5MUYyUnRzWWFHckhYTEc4Nm1WR0x0V0N1MEp5eER4WTJEazBSNFo3N2hDVklGWGpHUHFrbHR6Wnk5ZGRSbUU5YTRtMXpQcVZscHFNQVZlUE01anV4M3l4WWVOQmxVTDU0bHplRjZlc1F0YW5mTVo5RDc2VXVaa2hKcEFVaTE2RnZvejk1TndzRzdOaFlHSldkc3ZoVkl5dW1JZFRtZ1BCVWtDb2haazYxck4tUlhsQUZHd2tYU1k1bXJ2NVZVNHc?oc=5",
-      "day": "2026-12-08",
+      "title": "蘋果公司計劃明年推出其人工智能桌面機器人美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3lwT3BNc3V3ckYzc2QtRi1SZERYN2tSZjdmaE5WRzZUOEs4SE43VEFURjRkR1pxZ0pHdVdjd2RYekhJaG5oTnFfc2ZmNHdZRnhwY1B4aGo2M19VWUJ0ZEl2bWE1NkNKeWswZjQyb0ZRWXpuTUc2bHp6NHc2b0pFcUdmSXJtU08yWmc?oc=5",
+      "day": "2026-12-09",
       "rank": 7
     },
     {
-      "title": "人工智能代理融入日常業務 香港人工智能總會呼籲本地機構採用「Know Your Agent」治理框架",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4WlpPdUlQUnJnQ28tSjFpeDF4Ql9kZVowLVkyOHFVVm9kUWhlTTFzQ2RkOEVrSmNoZE1nZnVqYnJiQk9XSHJFQkNWRnU3V1pLaElMUWFadXdzMU12a25OdXpB0gFiQVVfeXFMUHhaWk91SVBScmdDby1KMWl4MXhCX2RlWjAtWTI4cVVWb2RRaGVNMXNDZGQ4RWtKY2hkTWdmdWpicmJCT1dIckVCQ1ZGdTdXWktoSUxRYVp1d3MxTXZrbk51ekE?oc=5",
-      "day": "2026-12-08",
+      "title": "【簡報包】AI 攻擊加速擴散 53 起國際資安事件揭露企業新風險",
+      "source": "CIO Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4cHZDV0xjY2dHc3o3UTA2YmdXRmlwTG1XbUFBNWVfcy1YZlVuUVJiY1JNa1ZGZGwyNkp1RDlFSGxIcEdX?oc=5",
+      "day": "2026-12-09",
       "rank": 8
     },
     {
-      "title": "美中安全議題蔓延，人工智能引發密碼體系衝擊| 東亞日報",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxTnUtdkRGV3oxQ1M2R1d0ZVlmcUZJeFhxV2l2cWRBZW9kc2IySTBYOVJPNHhYVG0wVXZPNUdLakpmOW1sOXQ1Zmw3aFpUbEpuMFlHMnZNNm5iMnhjVVFLb0pJaVFDdw?oc=5",
-      "day": "2026-12-08",
+      "title": "人工智能突破威脅數字安全",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE00dk1MZFpuY01hZkZRaVBWRm03SmVxMm5wN1NQTTZzUjI4aUQyNXpjSVdnMWdqSUFxQmlQZkZrRlplTS1pbndRQUlwX1Q5RzJzTkxFUjAwcXV0NG1Pek1WdEx5LUp1OTVOVnRvTUVDRlIzVWwxUkJrU1RxRDRlWU1fSUUyZDc3blZiVjdRYzhmVUo4ZnFF?oc=5",
+      "day": "2026-12-09",
       "rank": 9
     },
     {
-      "title": "富思人工智能規劃北美環保綠能算力機房- 商情",
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40RjBGWVVodU1HWUVWN0NwdXNfQzBZNUdMTDVYRldhcVIxNnJXQVVMTFlac2s3X2MwcmtBZXZFR1ZGVmxzdThJUkI4dXlOODNld1UzbzMtM2NGdW1GLWJv?oc=5",
-      "day": "2026-12-08",
+      "title": "教大匯聚業界與學界領袖 探討人工智能時代未來人才發展",
+      "source": "紫荊雜誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWVOVm1TRjlSTFJCM2JqSGZScU8xbTVnM0dnRVNDeXBrb1FCaVhtX0VicjVJTjhxbExvU1JxNmN1RzdMcEN3NXFFYkRFenB6RXZLUldNdWRyS1BOVExuNFVJdmx3eVpDbDd5U0cxbmNCd2pUQi1ad1ZCVXQ1YTFjdzFPVi1pb292M2pjVldHU0g?oc=5",
+      "day": "2026-12-09",
       "rank": 10
     }
   ],
   "articles": [
     {
-      "title": "江蘇有線(600959.SH)：公司人工智能業務現階段以智算資源服務為主",
+      "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EYnl5QWYwRjh2Uk56VkdLcjZ5YUpxcGVTVW9NZkpnaGcwMVVZZFpnZEcwWkwyclh3dXpmdVI1WVlFZXZDamhCemdsRnlhdGZUMGpFRXdXN0lBeFVsbG43Y1pkYU9Mb3PSAWxBVV95cUxPak1LeEpYQ3lmTFZQeENrRUx0cU0taFNLQU9Zb1Q2MFNsSncxYy1PVER1Y3cxYmhmUXZkb1JMWmhjSjBpVFpZRkFURS1kM095WmlKZGdZM1prQkJlMTQxRlczLW9paFcwRl9Ibko?oc=5"
+    },
+    {
+      "title": "比爾·蓋茨舊金山峰會發出AI警示，籲美國國會加快人工智能立法稿",
+      "source": "美南新聞",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBndG4ybEJrREZsVzdacWduTVVBTFVhZjZoQVRkRFZHaWlVV3lrVmpidzR4VHF5RGx2SDNBNTAwejlHQ0RVTGc?oc=5"
+    },
+    {
+      "title": "苹果公司计划明年推出其人工智能桌面机器人",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45THczSi1BdjlidjJUMEhkMmtUdlM1eVZMMnVkX1hCZ2xYTk1meTFYRmdyNHhkOUYtWHkwWUFVak9kN29VbDZpaDUyVDVtbFdNUGZjeUdWTW9TSkR5ZlpFekZ4c0RWcVpFd0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PdXQ3eTJBVVRsSXFJSEFzMmVtM1JWRU1TeEdRQ2RoLXVwY2RiSVoyN1RKT2YtVjRtZV9Kd0Z3RC1BTktYU01kTFRzeEJvZjFyaWVmQTd4UGp2SjZYejFGS2FoN2xxdw?oc=5"
     },
     {
-      "title": "馬斯克拋出六大預言：AI奇點已經到來，美國靠機器人擺脫債務危",
+      "title": "特朗普召集華爾街與科技巨頭，共商AI網絡安全！摩根大通、高盛",
       "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1RweVBhOUd0T2dSTVY2d0NWQ1pBd3RKbDNqUXdXM2R0TWNDVUcwRVlpR284S1M3M3piUjdqX1dSWXNXdnhteGd0WURwNXMwUjVLcG5NTUEtYU4zUjNtdEYzZzVGclZjVDFabVlfNDEzZFVseGM0NjZQT3Ewc3Bwdzh4R21XdU1qUDMwVjB4Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakxLSVF0VWxjTkdKcmZPVG5RbTI2eTZoX2NtV0dVNWQwN1ZJUVJMSTdqRTZUS0Q0Rmg5STExQmRyN3RGTjJJSVVQRnJ2ejM1aGc2U05jODcwMlRqcTl1aEpiUFBzUksxM0VJVXoxcU1mamZaeEVEMDNlc1dFWEJMUkFZQUhVc1BBQzBhdHVPX3FwOHFDLU9qYndrRGdCR213?oc=5"
     },
     {
-      "title": "法國公布首批人工智能風險評估 尋求在全球安全討論中發揮更大作用",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQVFdyX2taMXYwcDdHUUF4c24xbWNXM3JnbEFCNWtxMUZHR0NhZlM1aVI4VlhvUEh3THNMVTQ1VzNFX0hoRmhGZzN0bEpJbV8wRkJqLThuVHVhdDNIbTZndWdGb3hBMWZVVW5iNGp4NnlJcEdLOXJLM0NtYjIyTVpLdjNkd0hzTTR0WVRIakwzTFFFV0VaNjBiSGZkWTZ5cDRKRlFDNXpwZlZkZHdOVHBBT0RJMXdmV2NkNTU3VTBFX05LeWtiTXBObkpsblBxNTJhU05WYzFmMnRkbDJOV0xRaWVsV2ZtVnJ3aVJRYTNDMGhOdVJvWm9va1R5ZndJeVNaQnRxM1pYLUhlSGh6cWVWX2N4bVpNY19xUFN2WjhUajZZNG9vQTNsMGp6bVhnTmw2Yk83ZVR3eU8yNmNCMWwtTGdOZE1qTEZkUW9hdUJJMXFqWHBCS1VWcl91WWtQSHd1TTdKcjN6cmlNMHRIQmZyUUktWm1QZzQxbHV2REdTbk9Xelh1WVQtWWl6d1RHQ0dvcjUxMjB1V2pZbzlBQ3p4WG1HWm1LRXl5S2ZSeE13aEs0ampFWDF3RkZrV1BRem5CdWg0dmJuTXA?oc=5"
+      "title": "Box執行長表示隨著人工智慧代理承擔更多工作企業需要採取新的問責方式",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OWRFLVpsc1p0U0VXOUZfLU1OOTdXZjl2dDVuekdic1h2ODZBbTRvNWpXMVh4Skh5Z3pQVU9CUkJtYzVGME4xazk2cDluTE1RZ2FpcjF3UQ?oc=5"
     },
     {
-      "title": "高盛：下一批人工智能大贏家不會是科技股 料明年股市升勢更廣泛",
+      "title": "范駿華｜審慎檢視發展節奏築牢智能安全防線- 個人號",
+      "source": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTDJwcTBPWWlHOXYzVjZIU0Y5aVFBa2RfN2FlckRvc01CaWgwbHRuZmZ2d0MtVWdoY1c1cjY4Wjh2YUNqbGNGWXo5eWhrRXZKQVEyaWJsTUsyTzNITWxMLVB6Q0hyWXgyNlJqaVRvMFA?oc=5"
+    },
+    {
+      "title": "蘋果公司計劃明年推出其人工智能桌面機器人美股US Stocks Quote - 外圍新聞內容Golbal News Content",
       "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeXJnLTdyTkFLRUNOTVZZd2g3cms4VWNoM1pfY2hhcUsyT0ozRjg1d3NsUWlYRnZQVFVVZjFlcGJQR1g5YTRlOS1TX0E3NHJMSjZ4QmlXQUlac1FxOGViN0FCdGlJd1dLR1NRbjhFQk9Xc3NZV1dWSXFuZjZ5dnlsMmV5d3ZwdVBDZTB3?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3lwT3BNc3V3ckYzc2QtRi1SZERYN2tSZjdmaE5WRzZUOEs4SE43VEFURjRkR1pxZ0pHdVdjd2RYekhJaG5oTnFfc2ZmNHdZRnhwY1B4aGo2M19VWUJ0ZEl2bWE1NkNKeWswZjQyb0ZRWXpuTUc2bHp6NHc2b0pFcUdmSXJtU08yWmc?oc=5"
     },
     {
-      "title": "市場觀察 | 人工智能資本支出最新動向：2027年增長40%，2028年降至個位數。下一步如何？",
+      "title": "【簡報包】AI 攻擊加速擴散 53 起國際資安事件揭露企業新風險",
+      "source": "CIO Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB4cHZDV0xjY2dHc3o3UTA2YmdXRmlwTG1XbUFBNWVfcy1YZlVuUVJiY1JNa1ZGZGwyNkp1RDlFSGxIcEdX?oc=5"
+    },
+    {
+      "title": "人工智能突破威脅數字安全",
       "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlE2TTVQTjc3VkJyT1MyaEFLRXpaNEtZS3NJSnM5bGFpdG41dVdaYkJ1NjZDLTcwZ05pTEJ6RXpVTDRQMXpfWjdDVXUwdTZxY2RCd1RhNXRUeEhFUmNxVHRJbzMzY3M1b1dTWUlvVURkZVF6UF9GbW8zUERGdnZUYVp1R1c4bEl4dG01YjhBaE5UYUNnd0RjemFKYlV2cUNsR3dFZGtqdzQ2ZnJx?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUE00dk1MZFpuY01hZkZRaVBWRm03SmVxMm5wN1NQTTZzUjI4aUQyNXpjSVdnMWdqSUFxQmlQZkZrRlplTS1pbndRQUlwX1Q5RzJzTkxFUjAwcXV0NG1Pek1WdEx5LUp1OTVOVnRvTUVDRlIzVWwxUkJrU1RxRDRlWU1fSUUyZDc3blZiVjdRYzhmVUo4ZnFF?oc=5"
     },
     {
-      "title": "股票：人工智能驅動的拋售推高波動性——丹斯克銀行",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNHBxOFlkeHZ1ZHhZRmkzS2phLUxSbFJWdkEwT3BBLTZ0Y2NUem1RemZHeUMwemtaWXgySmZZbDdnTmFhMVRfLXVralFLQkNZeUJsMjROa3p6RFRYVGFoaXVuSnFRZ3BDaGd3SHN3VnpvaWlTT1B3QWhLQjlCQ2lYc3RzbjFEWXpuUExad0s0RXoxclVyZ2xLX2JUTTFXMTZSM2YxYjNxTWctYXdBOXJ1Z1FCSzRIWlpMOWUxbnhNWXBMSHN4M1E?oc=5"
+      "title": "教大匯聚業界與學界領袖 探討人工智能時代未來人才發展",
+      "source": "紫荊雜誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWVOVm1TRjlSTFJCM2JqSGZScU8xbTVnM0dnRVNDeXBrb1FCaVhtX0VicjVJTjhxbExvU1JxNmN1RzdMcEN3NXFFYkRFenB6RXZLUldNdWRyS1BOVExuNFVJdmx3eVpDbDd5U0cxbmNCd2pUQi1ad1ZCVXQ1YTFjdzFPVi1pb292M2pjVldHU0g?oc=5"
     },
     {
-      "title": "人工智能是得力助手，而非經濟學家的替代者：諾獎得主托馬斯• 薩金特談人工智能與經濟學",
-      "source": "巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQd0swSDRwSXRfakRpZ204ajZuRm94VGczRTY3NEdYTGU5YjlxcFdmSm1TOHFLRHc0RXVtM2x2WkZWTG45R0xRR1k1dmhWMk1nSGxVSXctOGJkVE9sZWlyZkRTOWpuOWFmSVd4clZpcE50YzZRWWgyMnBXdUhhRzFkeS05cEpCMTdsTGpjNzB6bHlZS3Ixeko5NDBzMk45dzNlbTZvUkhwbllhX19VaDc5MUYyUnRzWWFHckhYTEc4Nm1WR0x0V0N1MEp5eER4WTJEazBSNFo3N2hDVklGWGpHUHFrbHR6Wnk5ZGRSbUU5YTRtMXpQcVZscHFNQVZlUE01anV4M3l4WWVOQmxVTDU0bHplRjZlc1F0YW5mTVo5RDc2VXVaa2hKcEFVaTE2RnZvejk1TndzRzdOaFlHSldkc3ZoVkl5dW1JZFRtZ1BCVWtDb2haazYxck4tUlhsQUZHd2tYU1k1bXJ2NVZVNHc?oc=5"
+      "title": "楊萍：讓AI提供“數字勞動力” 回應消費企業數字化升級新命題--經濟·科技--人民網",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBISGhPRlpZM1pkSnhOc01JR2hCbXlHSG5VUUhMYkNNcUgwR28tY2pRMUhFWUVTODB3ZTF3V3dySDlmUzhkTU1zZnVRUml5SXdSMU9mbGVoNTgtM19DVWJQaVJlcEZKeDJYdjJTTTZYS3dOcU1M?oc=5"
     },
     {
-      "title": "人工智能代理融入日常業務 香港人工智能總會呼籲本地機構採用「Know Your Agent」治理框架",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4WlpPdUlQUnJnQ28tSjFpeDF4Ql9kZVowLVkyOHFVVm9kUWhlTTFzQ2RkOEVrSmNoZE1nZnVqYnJiQk9XSHJFQkNWRnU3V1pLaElMUWFadXdzMU12a25OdXpB0gFiQVVfeXFMUHhaWk91SVBScmdDby1KMWl4MXhCX2RlWjAtWTI4cVVWb2RRaGVNMXNDZGQ4RWtKY2hkTWdmdWpicmJCT1dIckVCQ1ZGdTdXWktoSUxRYVp1d3MxTXZrbk51ekE?oc=5"
+      "title": "AI 代理能幫你付款、修改資料，但誰來負責？香港 AIHK 提出「Know Your Agent」治理框架",
+      "source": "三嘻行動哇 Yipee!",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOSGIxelA3bGZmUkF3RFAxd0RGODgwdGM3N1hXWjJmNnNyaEVkYTR4T1NCc2UzMFBmYUlaZGduYnIyWFVjbFdBM1luT2ZpLXR1YXhKTTRsdjI5ZDNLX1pJcTF6eGFjTGk5RWJpUzc1aXlzRV9ESk9pUkVwNVMtbWl4aDZRQ2FtNlNnUWhPbWpfMGhtSmVJaUMybXhnRHRST3M1X3kwQVIwaTB1TEFEYWdDb21rWUJTRXhtbTJrMnpyZUxhT2d5Y21TcF9aR2RjRGM4d1lNRVptZ3pqejgzV3lVV01qZVNhV0FuUWpMOFcxRUpPdFZ1bXpUaFVySUw4Q3Q3angyZktsaThIQjRZeVo4UGFuMTFLVWp1S1lqZU05aW5Pa3Nnd1d4QjQtSjd6WWFmUkowREY3ZzR0Rjdodi04Z2JMTU05ekxB?oc=5"
     },
     {
-      "title": "美中安全議題蔓延，人工智能引發密碼體系衝擊| 東亞日報",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxTnUtdkRGV3oxQ1M2R1d0ZVlmcUZJeFhxV2l2cWRBZW9kc2IySTBYOVJPNHhYVG0wVXZPNUdLakpmOW1sOXQ1Zmw3aFpUbEpuMFlHMnZNNm5iMnhjVVFLb0pJaVFDdw?oc=5"
+      "title": "美國安局示警：外國勢力瞄準美頂尖AI企業",
+      "source": "大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qbEZxU29BSjMyRFJSTWxYczlBWWswSXFKLWROU0VxQl85SjZOSlUzZnZCaDJ1QS1JSXg3N0lPTl9sSm1hcE9KbUR5MWtldWhkUWtmLWlNcDQ2ZmwycENXX9IBZkFVX3lxTE1CbklybUNFQ2JqTVE0UHNwU21uMVhUaXlUdlBqekJIcmZxYThPY2ZQWWJ2ZDhFQ2QtamNXT3N3M0RjUjJ5R3Y2NmxvNmlwVUZYSm5PZzF6a0hZZWdMcDVfeVh5N0plQQ?oc=5"
     },
     {
-      "title": "富思人工智能規劃北美環保綠能算力機房- 商情",
-      "source": "工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40RjBGWVVodU1HWUVWN0NwdXNfQzBZNUdMTDVYRldhcVIxNnJXQVVMTFlac2s3X2MwcmtBZXZFR1ZGVmxzdThJUkI4dXlOODNld1UzbzMtM2NGdW1GLWJv?oc=5"
+      "title": "AI告訴BBC如何製造並引爆炸彈",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mb214UTR0X3hpQW1zOVlyX2VsZnFwZ2ZmTzJOOFpUS0EtbkdQY0JqTVRKWGs0QmlmeU9vQi1HUklVMFRsUnpsS2ZQNHNCU0NuZDlKZnpSZmNKb1Fja052YlhNZVFHc03SAWxBVV95cUxQZ3ZQSXk3Si14MUJ4T3YyLWNzS1RvOVVMQjdoX1d1NnZYbDg0NnhWcldSc0Q2clAzdEgwTnZmbnpGclVObTZ0MHZ5aDFta2FLZGFrcElGX3BhYU13REJoSlROX09TdmRzX2QtTm0?oc=5"
     },
     {
-      "title": "歐盟的里貝拉表示，人工智能和雲服務是優先領域，未來還將開展更多調查",
+      "title": "諾貝爾獎得主呼籲人工智能實驗室員工界定人工智能發展的邊界",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPeTNmYkdOVlhWTGxacFd5OC1uTGhFV3Q3NkttdF9xY2JYMVJySGV3aEJjZlJudDF5Ny1MZlBkZ0stOWRPaVR5RjRvaVRtMnBrc0prOWFGTGJmelM5RTc4aDZ5cW41al81dXVWcTZ2Q3AzQmxKVGlJ?oc=5"
-    },
-    {
-      "title": "“一片恐慌和混亂”：AI加密威脅令美企爭分奪秒，升級時間表大",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWlDeUJjTG5MR0RwcGFWZGp2b2lQVUtQTHV1Znc0dVg1TGxvYkNrdFk3ZTVTV3lEX0QzYjZqQi00Z29qTWk3Y2xoSEpHamh4MjEtRExJVU4xajZiUWpWSVhRT0ZtX0EzS3R1VzhSZ2lGMXpHMXgyQkNJcGl1UUpVbHl2QnNGZW5pel84YjNnZw?oc=5"
-    },
-    {
-      "title": "道瓊斯指數期貨上漲，人工智慧股票在美聯儲會議前反彈",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdFdCMHp2cGlOWFRDTTV0NGxFNHE3S1RjWFVOUUlCNy1teERhMzc1Mm5SYlVVejZHS193aDdUckJ6NktualZQUV9iWVY0bUE2aUQ5RHROTlA5V1BkMDFpUXlIeUZYZERLaWgtMC1mTFpPeG9WRGJ0MjFTVmwzRGlLNVNTSkkyYUNqdjBrbEl6cm55WEdDaHJVUTk0TUZTSUZrS2gtS2RkRkZ1b0dzbG5Jd01UTDFNTDh1czFyMUtxY091QkF2dmgweEtFaUVxSWd2WnhSbE9B?oc=5"
-    },
-    {
-      "title": "《紐約時報》就人工智能訓練一事以侵犯版權為由起訴馬斯克旗下的SpaceXSI公司",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2VEtfVTFsckZiWE5CVWl2MzlHVjBSaEVrSnpKZy1UcTF6QUFCcTZ0bldJZDFOUV9ad3pidDJwRE0yWHlIU1dWRGlNN281dHlHQW5jU1NrcXhNb1U4NU1KS0lkYVAyU0lJcGwyQ1dYNTZUMG5Vd2pz?oc=5"
-    },
-    {
-      "title": "科技股集體承壓，Meta逆勢上漲！華爾街看好扎克伯格的299",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0FPczNvempIdmhleDVqUzAzZHJiMmoyQ2tIRHpLTklKVlJYQW5EZVdtdklWcGRxSC14MjQ0Y2lrOXNrNXEyYUhTSUJBZ2QyNTJVNXl3Uk03Vk9lM2tiRDNSWDBtRG90VV9GSFVGcE40c3R1Vy11RWduME9hNVV0X1NocTZDbVduOUxKbExuSQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkbXdPbl96dUIydHpEQmFyVDZ1RlMtM0VBMm9FZnk1MFZUNWRRQ05pTWdCT2dCWTVWZU1WVGdQVlBqQ0E5cDBNd0g2bS1mUk5uZnFOZWhhcE5EUTAwSlFrNkdDU1U1UV9VWTBBcDhKVDJyUVlidzRn?oc=5"
     }
   ]
 }
