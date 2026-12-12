@@ -1,6 +1,12 @@
 {
-  "updated_day": "2026-12-11",
+  "updated_day": "2026-12-12",
   "featured": [
+    {
+      "title": "頂尖駭客分享如何利用尚未發布的人工智慧模型破解你所依賴的軟體",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tTjZkTF9BTkVZY1B1UWliU3FiZWlxNXp0RWY0SzRGa2FNWkVPb0gzV011M3BacVRFYWwtd2hpaDYzOHJBZXRsbHp0alp5UGtTVlY3R184bw?oc=5",
+      "daily_edition": "2026-12-12"
+    },
     {
       "title": "把“數據富礦”轉化為“產業高地” 懷柔科學城發布人工智能元數空間",
       "source": "人民网",
@@ -174,96 +180,135 @@
       "source": "Yahoo 財經",
       "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNRXdjci11ajJYbm0wMWNJUFE0bTdERUJxXzZPQ2FZdU1OeDFUXzN6SW9Ma3E1dWpyQnk1ZEN0Vzh3a094M1QxZzhOREVVSDhGbHBlTkZkTlozUjFaU05HUjdTMzh5Vm4tdDNMS2hGNFhMcG1QMXdxQ1RzenlMcXZHeGdEaVhmNmpBX1pqMVlMajRjazdDY0o5TFNQc3dXaXZfV09pTHMyZGdlRmNQQ0p0YnM2S2NGYXJ4M3RpcGtwLWdjRVQ2UnE1RUx5UDFxOHdMWS1NN2dpY3ppYS1aNGlBY0xycHA2Q3RjMVFEZEExQ1cxbGdlcDVWZ1VWX0V0b2RJN3RBTHB6aGFIa1lLNW10WXp6MV9ZaGh0azc5cHZQZ3kwUG4tUkJXVktXb0NXbDExeThIbXlvaXQ2THNrNGQwbzJwVWhHbVBvUUE?oc=5",
       "daily_edition": "2026-11-10"
-    },
-    {
-      "title": "微軟警告企業AI智慧體不能盲目信任！安全機制必須獨立於模型，還推出Guardian Agents負責監督",
-      "source": "T客邦",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Oa2tHcmdneFUxeG5VV01VOFhIVXB0VFk5VG9iUTA3V0ZUeFJ0dGtBUDlnV0RwNGkzZVVIQl9QZGl2U3g1RF9XYlE5d2ZCZ1MwTm9GZ0RZaDBfeG0tMXlIM0VNRjhwVGhKMnZpSkN5SV9TRHV0Nks5eHVWU2hzdw?oc=5",
-      "daily_edition": "2026-11-09"
     }
   ],
   "trending": [
     {
-      "title": "OpenAI和Anthropic已回覆歐盟人工智能辦公室信息請求",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UURBOXhkdXpPN0Zvbnk5dWM0ck9PenVibzRBaDBhb0piQWJHdWFZejVLVTRrcmwwT1RrMkJvWE5rMGRCRV9mRGM1a19NRGxsOFNDaHFQWDg1WU5NUHNZMC1nMmJocjdnc1E?oc=5",
-      "day": "2026-12-11",
+      "title": "頂尖駭客分享如何利用尚未發布的人工智慧模型破解你所依賴的軟體",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tTjZkTF9BTkVZY1B1UWliU3FiZWlxNXp0RWY0SzRGa2FNWkVPb0gzV011M3BacVRFYWwtd2hpaDYzOHJBZXRsbHp0alp5UGtTVlY3R184bw?oc=5",
+      "day": "2026-12-12",
       "rank": 1
     },
     {
-      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5",
-      "day": "2026-12-11",
+      "title": "马斯克：2028年底前实现超级人工智能的概率接近100%",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudE5rM2d2TTNkcHhWUGJmZjdhdkEybVA1c2JQWDRGU21Md1dLQUN5S0V1ejVXTnZRdkkyZnI4NmxUY3VUZEZKbnBJcG5qQzBwY3JaVUJ2S1dRMkcwU0xvcm1GWWxDZw?oc=5",
+      "day": "2026-12-12",
       "rank": 2
     },
     {
-      "title": "OpenAI和Anthropic已回覆歐盟人工智能辦公室信息請求美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUw2LXhxVVNvSEM3SE9YWjFPTTRxcy1qTl9lZlZnc3NRLVV4SEJycHdSTmNlcWE1dk90S2V0YkNsSG9UbndVVFhscnM4RkwwUUlUQi1tWE1QSU9Sd2NhZm53MkV5SkdyY1JncTdzMWs1dzJ4VnBhNV9pVVBISm8yRDBEZVlqNGdHcUE?oc=5",
-      "day": "2026-12-11",
+      "title": "把握人工智能“金磚機遇”（環球熱點） --經濟·科技--人民網",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RmNlYTNqX3pxVktuekVyYngyV3kxZk1KVEZRcjg5cjR2UFpzTDFHLU9ibjZLcURMNjVIQkt1Q21RdEc2d3M1M2szMUZDTlppTXIyX2tUNXM0cUxkcTl2dUFOUi1QcER1blh1aEVHbFg3N1JH?oc=5",
+      "day": "2026-12-12",
       "rank": 3
     },
     {
-      "title": "台塑、富邦集團攜手合作 宜蘭蓋大型人工智慧運算中心",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMmlyRFFsX3JBRGtNMVJJMzYwYWMzYmwzeDVOME9yRnhiWjJsVEtOaXk0Q2UtcDBqNUZUckppSGNxRGJfS2R3eFY3QmVNUERnU1F0X0ZfZ0hXSTVyMldB0gFkQVVfeXFMTkhILWlHYW5xMmd4RlBZNjIxWmNwVlZ5SHZ1U0QtRWxvMFB0ZGp6VHR5aDhlZ0ZZOXZRX1BOOHBOMVRZV1RaUWtZcGtPeEx1Ui1HbFhCOEloMWg2Vmcyb0dOV2FwSQ?oc=5",
-      "day": "2026-12-11",
+      "title": "中共AI審查法輪功信息 拒答 歪曲 刪答案",
+      "source": "大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSXdCSW1IZXoyMjY2RHA4bUFsQm94ZDQtb0tRY1hVaXVPWU9aMlhKU3JjU1lvaEVPaU1qQnk3bGFxUHRkWEdLeHZUQ2VoejduVmxjcTJfSlBMM0g5SGYxWE930gFnQVVfeXFMUHhRRzhvSDIzQWtlSVBtR2VGUTc3anVCZWUydVlveldSX19PaEplNjZIQ1kxcmNiRjBpc2hqQUhoZC1kbHNTQW94d1JqT09kTE5XbHpHM0dyXzlkSlc0M3ZUM0oteE1ncw?oc=5",
+      "day": "2026-12-12",
       "rank": 4
     },
     {
-      "title": "美國市場展望｜油價回落之際期指反彈；人工智能融資持續受關注；納斯達克成分股調整尚待確認",
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTF8xTHFFZ25DZVVKSmdWZ2p0dlJRWkgzck15cVExdnVxdHVGSmFySDhnSVBZa0ZFelJMM0F0LVN2SFhicVBTdWlnWElMZ0lpOXZPR1dDNU91Vk9uQ2ZoXzkwUnVoZC1fek1Kang4WElwLXJfSXZPd1BYdzBPYUZ6WkQ4dGJvRG9xRWJwVnQ4SVEzS3FIU2FSZFBpSklwYXZOcEJGYVFmdDdLb3Z2dmhicnNCc3JqbHlqdFE?oc=5",
-      "day": "2026-12-11",
+      "title": "「我們的時間不多了」： Microsoft 警告稱，60天內可能發生大規模人工智慧災難",
+      "source": "Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkUzV1ZtZ1pLTi1RaFp0U3NzV1BLRFotMUZ0cnZTdUJ0SjJNOC1aalZZbFNOZnJlbjBDaGlYOGtkSHB1RHlteldOU01saEk3dXVPR2FybXhiTUd0WnRTdE9ReUdWbW11eHlrTlYwcEJJQjNnZDJXVkNrX0dUVjd2TXV4N013VTNsSlU3ZWtwdnlqVE40SGpQQmNBVFEzRVNSdWFEaWZsOVBmMV9JX3Jj?oc=5",
+      "day": "2026-12-12",
       "rank": 5
     },
     {
-      "title": "預計 Gavin Newsom 今天將提出新的人工智慧安全措施 你需要知道的事項",
-      "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cmdiNTgzU1NnUW5EVmdWMTh5aXEyREFhajJPN0FRV3A5TEkwQ20zRWhlUDNRWXhZZGp5VS1Rc29DVDBDZ0lrUVprSllWQ1ZNbGI3UEVqcw?oc=5",
-      "day": "2026-12-11",
+      "title": "馬斯克看好2028年前實現超級人工智慧，「白毛股神」Serenity稱科技巨頭將面臨資源瓶頸",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qWUZ1RFNrazBLRnNrdXNTcmI4OXczVTI3RTZuSm9IUG1samhySmNuNG9qRUh6aWJxWVFjSmZCS2FIdDFVS09pbjJ4eHpYcmc?oc=5",
+      "day": "2026-12-12",
       "rank": 6
     },
     {
-      "title": "OECD：AI職場應用已提升生產力　窮國採用率低恐落後",
+      "title": "RTA與Robo.ai的Neurovia AI簽署諒解備忘錄，探索提升視覺數據管理效率，以支持智能與可持續出行",
       "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByR0RfQUluLWxxLVctNUZqM296akFCNVliZlgwX3pCOTFESmtOUjgyb0FhVmwyN2xsakJ0UmNuSE5lRXRLT0pxUHBJOTRxb1JNT05oejYtVTRsZ9IBX0FVX3lxTE9IaEE3OUFLVUllN1Y2SFkzQU9VWUVfNkVLWk4tekFHdE12NFlfR095RU90b2JHWlRtR2F6RmF1R3NBWVpCLXpLZHRKUnVmRW52RzdMcWFjcVRqU01DZW5N?oc=5",
-      "day": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05b1l2UVI4SFFpTzV1RDVkbkpSR0FXMllrV1NTelI2Wm52THY1dmpBMndUS2E0SU1KWTFWTkJPdldLZi1Kc2ZfanpXU3dZX2lyRVV5QWVYUnp4TGxp0gFiQVVfeXFMTUdJNTY0Vk9UWGZHWC15NDVoQ1Rtb0Vqd0tRdmthbG5rYWxnMU44VUhCQzdBekV1MlpFWGRZV1VyMHVfRVU5N2ZkQl8wRnRLV2U2V1UwOURMMzhnNDVIQS1ucGc?oc=5",
+      "day": "2026-12-12",
       "rank": 7
     },
     {
-      "title": "馬克龍籲歐洲合力支持法國人工智能公司Mistral 稱其為“歐洲公共產品”",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQaGdndEFZLWV3OG0tb1h2NWlQMVFrTV84YUk0aXlOY1NJSk10ckJtT2JncUp4OW16UEhpWW8yVTQ5UGVCbHFpMVdxdnZ6bm5LRWZfc2VGcU5KOHoxYWhMdTluS20tMWxRWW9kY0xmWU40ZHBzR0VTWVpEbWw5UXVDcUcyVVZUdi1RLVQwdFlsOWtyVkM3akxZQldVLTI0eFBNSzJrZlc5V2tYSGJpXzNmVWR5cUE3VktYSndjRy1ncVkwUm54X2xWWXVLWnRvLWxGdFQxaERxXzhPRGtmV3FJNjVHVDJkN28tNzkyOUxhZzFheGFEanl1ZjVTYS1zUHZaU2cxZENRTGE1M0p2bnY3eFVaT2tCSXlKT1llQWJTZ1l2V1p3VEMwUi14Y0I0OUU1LWxsNTVrbDFzeHd0ZHQ5amQyd1cyUDBWSUh4U09VMzZzVjBoaEZ4WldtQk5OaGQ5eDZnVFlaaVJ6OWFoWHN0ZnE1SmM0XzBYMThoX2t6UXdBS09yTHlGc0Z1YS1vck9LMkdJYnBJcGplSGY4X180dXZ2Y3VEczBDcmRfWDlzSQ?oc=5",
-      "day": "2026-12-11",
+      "title": "Woolpert 旗下公司B-Global Tech 獲委任為日立全新模組化人工智能數據中心提供獨立設計審查服務",
+      "source": "BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPS1pnYnN5RGNXN0hOVHBveXlzWkE0a3RKamxGa0ZFdHVEZEsxT2s1TF9MbHlBVjI0dll1b3pmSUZQbUxPNzltQzg3eDBQQVQ1RG5mT0pwd3lpUk1UUFZaTUhMeTNZV254SUNqQ0c0VHpscVdKWXFCVWZxWHRWN3c0VXN0Ni01ajluNHVvT2NyRjdmd1JhNVI0RjZhYzJ3Q3dhR1dhN2pTOENYdnZtRVEtYncwbG9UWE9qZVlmU2pnaUlSSU5OQzFQb2dMNTJuOFlSZ0ZaQVpidFZVdlh6Y2RqRmpMN1BlNklJdm8tVTR1b0VVU2Ezd3d2d0Fia283aHc3QVB1M1VKV1VMTUNPSFMzY0RtbXZ1VnJocUhjZmVuWGRRMXlVTTk3c0NSQ0F3OWxkaUN2cTRIQ2FpU3ZNZ3IwM1FvcUdNWkU3REppZ0VXUzFUNHo1VVpsMGQ0Qk9kbThGSjBCb2FRT09JTjQ5NXViMkh1b1EyOVhfWGVvcVdoMm80Z2lsbllLc3BpMTBBb3hwMi1KMUE2dXhwMzA0b3dzYXZTRFlhbjYtcXZ1NzBZTjg3VDM1N0Naa2xXemRXdlFEODZTLVIyMU91UndkLTdnTWx2dzFoZHJ4MHU3TS1Vc2dzTXZ0S0UwbVVFN0hFdnI4ODc1OG8wUmxRWXYwZ0E?oc=5",
+      "day": "2026-12-12",
       "rank": 8
     },
     {
-      "title": "墨芯人工智能出席2027 WAIC HONG KONG 以稀疏計算助力下一代AI算力基建",
-      "source": "DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlhVzNKblEyVEQwdjFlN09rODJ3M2c3YlNwZTZVbzd0eFZOcXlXbmxmX29MbnJUWFJ2ZXhsM2dHbGFDQkpNY1M5anh2b2ZOTHdBSUM4cmx1N2cxbjRDNU9JZjFsWWszUFFOeHowZGNEdURJTUdqNk1tM0VtVnA0Njk2eUlqczlvakhGNnRR?oc=5",
-      "day": "2026-12-11",
+      "title": "科技｜螞蟻集團加碼在港AI布局 井賢棟：參與建構香港人工智能產業生態",
+      "source": "Fortune Insight",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNb1YxeVRHeGE3ak8xd0NxUW1oVUlJZVp6UWRsTzBkbTZwVTY5aEVfc1E1QmVSX2xMcWN0SmR0ZklsMFBmNUZ5Y1VoYUUxbHZvdzlXM29BTURDSWV4UDQyWlMybmdneE9IWDZXVVdNc3lEdlN4b1JzbE1ld3AwbExsdWIyWE9ibzZucjlHWGxCNUpOejdOaW9aeWdQcnhBSnlZQTdBUS0tblA2cDc2dnVXQTFJV24tdmJRZHZYY1BEcHFYN1A1Qk53NHhFLUdKbFJNS05RMFgwNEhRX0RsNmVza1ItTFpIbmtKRG10NDhYQkFXcmdKcldnYjF1ejRsMUdNRFFwRkJTVjBmWTBEaHFmVzNfQjdYM2JQY2l6VVhvcTIyNUMtbGwzTEo3MVpDM0tLMkZuM3B6U0xjZTdTM0ZBTWdhNk9NUlBxSEhrUVBVUVVfVHZ4RTBsVmhOeE1oX1VsaGVlRy1obzFoMFZ4RU9iMWNTSFR1TTZCSzlXVjJLM1RnV0N1RzlDY0QwaWxnYWtocTFfOTYyNHp5WGNFUEowSGtYeFdHWEZrTUxJdFAxT1l3SlhNZDF3NUFaeHQtOVpUV1pBRGJqNHRkbGVRb3FheXdBQS1PeExWZEUw?oc=5",
+      "day": "2026-12-12",
       "rank": 9
     },
     {
-      "title": "把“數據富礦”轉化為“產業高地” 懷柔科學城發布人工智能元數空間",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52VTRLYzJFV1ZtUFBZXzhBN0hHc0ttbEs4VXhtUzROdGIzc01YSFZ5d3Y1S2Q1cm4zS0lfZ0ZWYlRTUGZMeS1Kd1lNMXBnZFZrNkZOSk52aXFVTXVPNU1mVjFfb1VzaW1MLWtPTUZEaw?oc=5",
-      "day": "2026-12-11",
+      "title": "解讀中央經濟工作會議/中央強化就業優先 有效應對AI影響 專家：讓技術紅利惠及勞動者 儲備AI人才",
+      "source": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16ZnpTOWNUcHRSeXJGYmp4RFhSV0dLQnFuS053dGhCZm8zbUJXMm8ydHZsUFB6VUxJZnBEWjFsQ2RKM2tLc0VDWThFOTlnTGlGMWgzanZkZFB3VlhzVDhQTkF3OGYwT2tsd3g4LWVwVWZBVGtJ?oc=5",
+      "day": "2026-12-12",
       "rank": 10
     }
   ],
   "articles": [
     {
-      "title": "OpenAI和Anthropic已回覆歐盟人工智能辦公室信息請求",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UURBOXhkdXpPN0Zvbnk5dWM0ck9PenVibzRBaDBhb0piQWJHdWFZejVLVTRrcmwwT1RrMkJvWE5rMGRCRV9mRGM1a19NRGxsOFNDaHFQWDg1WU5NUHNZMC1nMmJocjdnc1E?oc=5"
+      "title": "頂尖駭客分享如何利用尚未發布的人工智慧模型破解你所依賴的軟體",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tTjZkTF9BTkVZY1B1UWliU3FiZWlxNXp0RWY0SzRGa2FNWkVPb0gzV011M3BacVRFYWwtd2hpaDYzOHJBZXRsbHp0alp5UGtTVlY3R184bw?oc=5"
     },
     {
-      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9laXhxLW1vVlJqSlZ0RW55R1JhaXBqallVeUZobDZ2UmtiaDhFMml3eXB3YUdSWU9vVUNOMjRFZjJNUG5hcjVsN0pmbmp6ZDk0VkVWUDN4dWlYbHBDd3prdFRyVHlMc1nSAWxBVV95cUxNa1NiMnhMc1cxOHJHdHRmbl9xb2sydTVVN2owUjllUldsaW05bEhSQ1VWRkRpblZLei1NaGdpVjV4aXpxQlhyNHBaNkFCNFZtZkZFTmFQYTRQemk1Xy0xQ01tTGNSOE40WGtqbFY?oc=5"
+      "title": "马斯克：2028年底前实现超级人工智能的概率接近100%",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBudE5rM2d2TTNkcHhWUGJmZjdhdkEybVA1c2JQWDRGU21Md1dLQUN5S0V1ejVXTnZRdkkyZnI4NmxUY3VUZEZKbnBJcG5qQzBwY3JaVUJ2S1dRMkcwU0xvcm1GWWxDZw?oc=5"
+    },
+    {
+      "title": "把握人工智能“金磚機遇”（環球熱點） --經濟·科技--人民網",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RmNlYTNqX3pxVktuekVyYngyV3kxZk1KVEZRcjg5cjR2UFpzTDFHLU9ibjZLcURMNjVIQkt1Q21RdEc2d3M1M2szMUZDTlppTXIyX2tUNXM0cUxkcTl2dUFOUi1QcER1blh1aEVHbFg3N1JH?oc=5"
+    },
+    {
+      "title": "中共AI審查法輪功信息 拒答 歪曲 刪答案",
+      "source": "大紀元",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSXdCSW1IZXoyMjY2RHA4bUFsQm94ZDQtb0tRY1hVaXVPWU9aMlhKU3JjU1lvaEVPaU1qQnk3bGFxUHRkWEdLeHZUQ2VoejduVmxjcTJfSlBMM0g5SGYxWE930gFnQVVfeXFMUHhRRzhvSDIzQWtlSVBtR2VGUTc3anVCZWUydVlveldSX19PaEplNjZIQ1kxcmNiRjBpc2hqQUhoZC1kbHNTQW94d1JqT09kTE5XbHpHM0dyXzlkSlc0M3ZUM0oteE1ncw?oc=5"
+    },
+    {
+      "title": "「我們的時間不多了」： Microsoft 警告稱，60天內可能發生大規模人工智慧災難",
+      "source": "Root-Nation.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkUzV1ZtZ1pLTi1RaFp0U3NzV1BLRFotMUZ0cnZTdUJ0SjJNOC1aalZZbFNOZnJlbjBDaGlYOGtkSHB1RHlteldOU01saEk3dXVPR2FybXhiTUd0WnRTdE9ReUdWbW11eHlrTlYwcEJJQjNnZDJXVkNrX0dUVjd2TXV4N013VTNsSlU3ZWtwdnlqVE40SGpQQmNBVFEzRVNSdWFEaWZsOVBmMV9JX3Jj?oc=5"
+    },
+    {
+      "title": "馬斯克看好2028年前實現超級人工智慧，「白毛股神」Serenity稱科技巨頭將面臨資源瓶頸",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qWUZ1RFNrazBLRnNrdXNTcmI4OXczVTI3RTZuSm9IUG1samhySmNuNG9qRUh6aWJxWVFjSmZCS2FIdDFVS09pbjJ4eHpYcmc?oc=5"
+    },
+    {
+      "title": "RTA與Robo.ai的Neurovia AI簽署諒解備忘錄，探索提升視覺數據管理效率，以支持智能與可持續出行",
+      "source": "經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05b1l2UVI4SFFpTzV1RDVkbkpSR0FXMllrV1NTelI2Wm52THY1dmpBMndUS2E0SU1KWTFWTkJPdldLZi1Kc2ZfanpXU3dZX2lyRVV5QWVYUnp4TGxp0gFiQVVfeXFMTUdJNTY0Vk9UWGZHWC15NDVoQ1Rtb0Vqd0tRdmthbG5rYWxnMU44VUhCQzdBekV1MlpFWGRZV1VyMHVfRVU5N2ZkQl8wRnRLV2U2V1UwOURMMzhnNDVIQS1ucGc?oc=5"
+    },
+    {
+      "title": "Woolpert 旗下公司B-Global Tech 獲委任為日立全新模組化人工智能數據中心提供獨立設計審查服務",
+      "source": "BusinessFocus",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPS1pnYnN5RGNXN0hOVHBveXlzWkE0a3RKamxGa0ZFdHVEZEsxT2s1TF9MbHlBVjI0dll1b3pmSUZQbUxPNzltQzg3eDBQQVQ1RG5mT0pwd3lpUk1UUFZaTUhMeTNZV254SUNqQ0c0VHpscVdKWXFCVWZxWHRWN3c0VXN0Ni01ajluNHVvT2NyRjdmd1JhNVI0RjZhYzJ3Q3dhR1dhN2pTOENYdnZtRVEtYncwbG9UWE9qZVlmU2pnaUlSSU5OQzFQb2dMNTJuOFlSZ0ZaQVpidFZVdlh6Y2RqRmpMN1BlNklJdm8tVTR1b0VVU2Ezd3d2d0Fia283aHc3QVB1M1VKV1VMTUNPSFMzY0RtbXZ1VnJocUhjZmVuWGRRMXlVTTk3c0NSQ0F3OWxkaUN2cTRIQ2FpU3ZNZ3IwM1FvcUdNWkU3REppZ0VXUzFUNHo1VVpsMGQ0Qk9kbThGSjBCb2FRT09JTjQ5NXViMkh1b1EyOVhfWGVvcVdoMm80Z2lsbllLc3BpMTBBb3hwMi1KMUE2dXhwMzA0b3dzYXZTRFlhbjYtcXZ1NzBZTjg3VDM1N0Naa2xXemRXdlFEODZTLVIyMU91UndkLTdnTWx2dzFoZHJ4MHU3TS1Vc2dzTXZ0S0UwbVVFN0hFdnI4ODc1OG8wUmxRWXYwZ0E?oc=5"
+    },
+    {
+      "title": "科技｜螞蟻集團加碼在港AI布局 井賢棟：參與建構香港人工智能產業生態",
+      "source": "Fortune Insight",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNb1YxeVRHeGE3ak8xd0NxUW1oVUlJZVp6UWRsTzBkbTZwVTY5aEVfc1E1QmVSX2xMcWN0SmR0ZklsMFBmNUZ5Y1VoYUUxbHZvdzlXM29BTURDSWV4UDQyWlMybmdneE9IWDZXVVdNc3lEdlN4b1JzbE1ld3AwbExsdWIyWE9ibzZucjlHWGxCNUpOejdOaW9aeWdQcnhBSnlZQTdBUS0tblA2cDc2dnVXQTFJV24tdmJRZHZYY1BEcHFYN1A1Qk53NHhFLUdKbFJNS05RMFgwNEhRX0RsNmVza1ItTFpIbmtKRG10NDhYQkFXcmdKcldnYjF1ejRsMUdNRFFwRkJTVjBmWTBEaHFmVzNfQjdYM2JQY2l6VVhvcTIyNUMtbGwzTEo3MVpDM0tLMkZuM3B6U0xjZTdTM0ZBTWdhNk9NUlBxSEhrUVBVUVVfVHZ4RTBsVmhOeE1oX1VsaGVlRy1obzFoMFZ4RU9iMWNTSFR1TTZCSzlXVjJLM1RnV0N1RzlDY0QwaWxnYWtocTFfOTYyNHp5WGNFUEowSGtYeFdHWEZrTUxJdFAxT1l3SlhNZDF3NUFaeHQtOVpUV1pBRGJqNHRkbGVRb3FheXdBQS1PeExWZEUw?oc=5"
+    },
+    {
+      "title": "解讀中央經濟工作會議/中央強化就業優先 有效應對AI影響 專家：讓技術紅利惠及勞動者 儲備AI人才",
+      "source": "大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16ZnpTOWNUcHRSeXJGYmp4RFhSV0dLQnFuS053dGhCZm8zbUJXMm8ydHZsUFB6VUxJZnBEWjFsQ2RKM2tLc0VDWThFOTlnTGlGMWgzanZkZFB3VlhzVDhQTkF3OGYwT2tsd3g4LWVwVWZBVGtJ?oc=5"
+    },
+    {
+      "title": "馬斯克︰未來兩至三年AI智能體Token消耗量 將達人類用戶1000倍",
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGYVc4bkpqYUozR2tyXzJQUEZNQXNkbGtyel9INXR3QzBmVzhtZGROOVhNaXQ5SndyWnk3bDg3TXl2aHBFZG5MV1pQMmJXQQ?oc=5"
     },
     {
       "title": "OpenAI和Anthropic已回覆歐盟人工智能辦公室信息請求美股US Stocks Quote - 外圍新聞內容Golbal News Content",
@@ -271,64 +316,19 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUw2LXhxVVNvSEM3SE9YWjFPTTRxcy1qTl9lZlZnc3NRLVV4SEJycHdSTmNlcWE1dk90S2V0YkNsSG9UbndVVFhscnM4RkwwUUlUQi1tWE1QSU9Sd2NhZm53MkV5SkdyY1JncTdzMWs1dzJ4VnBhNV9pVVBISm8yRDBEZVlqNGdHcUE?oc=5"
     },
     {
-      "title": "台塑、富邦集團攜手合作 宜蘭蓋大型人工智慧運算中心",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMmlyRFFsX3JBRGtNMVJJMzYwYWMzYmwzeDVOME9yRnhiWjJsVEtOaXk0Q2UtcDBqNUZUckppSGNxRGJfS2R3eFY3QmVNUERnU1F0X0ZfZ0hXSTVyMldB0gFkQVVfeXFMTkhILWlHYW5xMmd4RlBZNjIxWmNwVlZ5SHZ1U0QtRWxvMFB0ZGp6VHR5aDhlZ0ZZOXZRX1BOOHBOMVRZV1RaUWtZcGtPeEx1Ui1HbFhCOEloMWg2Vmcyb0dOV2FwSQ?oc=5"
+      "title": "【聚焦中央經濟工作會議】中央經濟工作會議三提AI 釋積極信號專家：構建發展與治理完整閉環- 內地",
+      "source": "香港文匯報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvSUZCVWpmZ09VQlJPOFpQNWdHT2ZzVVFDYWlvUHpVVFJTeHljYzN4U0ZfbXlFVUQyMlRQc0FBQjF0T1FOQ2tqeno5VzYya3RZbkl5dEg5bEY3azZwM0dFaUtMMDF5dlBQd2tZQXlBY1RCYVpYcnBZ?oc=5"
     },
     {
-      "title": "美國市場展望｜油價回落之際期指反彈；人工智能融資持續受關注；納斯達克成分股調整尚待確認",
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTF8xTHFFZ25DZVVKSmdWZ2p0dlJRWkgzck15cVExdnVxdHVGSmFySDhnSVBZa0ZFelJMM0F0LVN2SFhicVBTdWlnWElMZ0lpOXZPR1dDNU91Vk9uQ2ZoXzkwUnVoZC1fek1Kang4WElwLXJfSXZPd1BYdzBPYUZ6WkQ4dGJvRG9xRWJwVnQ4SVEzS3FIU2FSZFBpSklwYXZOcEJGYVFmdDdLb3Z2dmhicnNCc3JqbHlqdFE?oc=5"
+      "title": "紐約實體AI新創募資突破20億美元 機器人產業生態成形",
+      "source": "Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPbFZoMF9EbWhEUzB5MXVnSnNPRXJSZE5PcDM0UkxvUkxFMDJOS2I3RzI4T0NvRlBBaV9tc1RPSW44WlpZYmxLYmhSRG90THZobUZIdmNOZlRFcmU5b0R5bHZBQ3lrS0FpbGZSdlFHM1NudXhaRXNfVXN3aUpMT296RmQ3NjRWR05tYnAyWXl5VUg1YjVURWJBRC1mMWZsTllUOVVvMUZEMDFnalF4NWQ2dFZ1Q1BsWnVLOUhLUGMyaEZ5QThlckFXV3dJMi1PRFBRbnI2d0NfOWNFbFFacE8tUmZucHFCbWQ5eGw2NXpnUjJ1bE9lRTFJVzJCVFc5VXVIbkZhb0JfSmVWTUF4WjhIb0hqeWNFWjB1QklhaURNUU5ZSjRDc21EajczbThRdHl6QkZIclIyMFBnbDM2djlvTjZCLUlCWG9fdE1xVzNyaHpFZDdXT1g5NWd5TUpzN2tld0FVTXF4a01Qdw?oc=5"
     },
     {
-      "title": "預計 Gavin Newsom 今天將提出新的人工智慧安全措施 你需要知道的事項",
+      "title": "摩根士丹利：做好準備迎接人工智慧重新點燃美中貿易戰",
       "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cmdiNTgzU1NnUW5EVmdWMTh5aXEyREFhajJPN0FRV3A5TEkwQ20zRWhlUDNRWXhZZGp5VS1Rc29DVDBDZ0lrUVprSllWQ1ZNbGI3UEVqcw?oc=5"
-    },
-    {
-      "title": "OECD：AI職場應用已提升生產力　窮國採用率低恐落後",
-      "source": "經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByR0RfQUluLWxxLVctNUZqM296akFCNVliZlgwX3pCOTFESmtOUjgyb0FhVmwyN2xsakJ0UmNuSE5lRXRLT0pxUHBJOTRxb1JNT05oejYtVTRsZ9IBX0FVX3lxTE9IaEE3OUFLVUllN1Y2SFkzQU9VWUVfNkVLWk4tekFHdE12NFlfR095RU90b2JHWlRtR2F6RmF1R3NBWVpCLXpLZHRKUnVmRW52RzdMcWFjcVRqU01DZW5N?oc=5"
-    },
-    {
-      "title": "馬克龍籲歐洲合力支持法國人工智能公司Mistral 稱其為“歐洲公共產品”",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQaGdndEFZLWV3OG0tb1h2NWlQMVFrTV84YUk0aXlOY1NJSk10ckJtT2JncUp4OW16UEhpWW8yVTQ5UGVCbHFpMVdxdnZ6bm5LRWZfc2VGcU5KOHoxYWhMdTluS20tMWxRWW9kY0xmWU40ZHBzR0VTWVpEbWw5UXVDcUcyVVZUdi1RLVQwdFlsOWtyVkM3akxZQldVLTI0eFBNSzJrZlc5V2tYSGJpXzNmVWR5cUE3VktYSndjRy1ncVkwUm54X2xWWXVLWnRvLWxGdFQxaERxXzhPRGtmV3FJNjVHVDJkN28tNzkyOUxhZzFheGFEanl1ZjVTYS1zUHZaU2cxZENRTGE1M0p2bnY3eFVaT2tCSXlKT1llQWJTZ1l2V1p3VEMwUi14Y0I0OUU1LWxsNTVrbDFzeHd0ZHQ5amQyd1cyUDBWSUh4U09VMzZzVjBoaEZ4WldtQk5OaGQ5eDZnVFlaaVJ6OWFoWHN0ZnE1SmM0XzBYMThoX2t6UXdBS09yTHlGc0Z1YS1vck9LMkdJYnBJcGplSGY4X180dXZ2Y3VEczBDcmRfWDlzSQ?oc=5"
-    },
-    {
-      "title": "墨芯人工智能出席2027 WAIC HONG KONG 以稀疏計算助力下一代AI算力基建",
-      "source": "DIGITIMES",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTlhVzNKblEyVEQwdjFlN09rODJ3M2c3YlNwZTZVbzd0eFZOcXlXbmxmX29MbnJUWFJ2ZXhsM2dHbGFDQkpNY1M5anh2b2ZOTHdBSUM4cmx1N2cxbjRDNU9JZjFsWWszUFFOeHowZGNEdURJTUdqNk1tM0VtVnA0Njk2eUlqczlvakhGNnRR?oc=5"
-    },
-    {
-      "title": "把“數據富礦”轉化為“產業高地” 懷柔科學城發布人工智能元數空間",
-      "source": "人民网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52VTRLYzJFV1ZtUFBZXzhBN0hHc0ttbEs4VXhtUzROdGIzc01YSFZ5d3Y1S2Q1cm4zS0lfZ0ZWYlRTUGZMeS1Kd1lNMXBnZFZrNkZOSk52aXFVTXVPNU1mVjFfb1VzaW1MLWtPTUZEaw?oc=5"
-    },
-    {
-      "title": "股票：人工智能擔憂和利率恐慌引發全球拋售——德意志銀行",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTWxMZUZQWFBXel90b0E3ZTZjMUI0dm5IMThSUGZVRWdZZnVXdDBVenloNGh2MWNQVmViRXRhNEU4Umg1N2tHSWdrRmpVY3o5TmRGc1Q2aDVsYm5JWHM0R1BScFNtTWNLdWN4anBDR1o0TjNXQW0xd2p0ak9ZNS1DWVBZRmtmeFRlTGYtbUpkWHc2YTluWHFJNEN3a3hWeDhzZW93YWZfX2VERElscnBubVVFbWJnN2Z1bEFFWmxGdWZfaUlmSlFtMXpkX0VHZnh6ajZUQ3B3?oc=5"
-    },
-    {
-      "title": "比尔·盖茨警告：到2027年，人工智能可能导致网络攻击频发，甚至每周都有发生",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yOWJIWGlWVklkU2NVcUMyVWpJbFlYbE5LTk5KendvNGpPU3pVdmlHRTNJNS00a0VMeWQ5Q1lvaDZxZFExT21WTUd3YzFTblo1S3FwSU56R3hzNERmdGtPYzdSVndZUQ?oc=5"
-    },
-    {
-      "title": "《大行》里昂：續縮減北亞人工智能敞口 加碼印度澳洲及東盟",
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vQ0Q0VHVGa3FldWxya2RiOTVKc2FKN1JmU2REQjJpbWhzdGxTZTBEMUtVLTFFYkVfajhRQ1BfNUs4d2w5NW5fWDFYMW1pUHlONnlCcFk1ZlZIT0JLSDBVbWxvUC16TktJS0t4QnZkc0c?oc=5"
-    },
-    {
-      "title": "人們向 Anthropic 坦承過度依賴人工智慧的恐懼 他們的故事令人悲觀",
-      "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ra2cyajRtWEsxZUYyQkVZUW80RGRtby1iY2lnRm9wazJudDRMbWkxWHZEcWdncEtTNjRsbjI5UkVSRjB1M3RxZDIwN1R2Z0RZOE1pZnc4aw?oc=5"
-    },
-    {
-      "title": "市場觀察 | 人工智能的下一場危機並非芯片，而是資金、算力與需求",
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxORnFtSXVsSUNPZ3lqSnZNMy1HRkpBWi0zUm1LTDl2S05GUVBxOFJSQ0UwTmhJRFBuaWVpWmR5WVJwVzY2WTZXcjZ5S3JsMnJWUEtyX1pfNFNBMkwwQUstZHVObmxyRHdlNnFfbkFSaUxhV0dnMHpZQkFLdVBLTnZTbFFBcjJneHNEYnROd0ZobXVEbTNpUjFvNEprX19MSThVTUlJdHVaSHlDWVlBRzRlMXZKY2t2SC1QV0pwdnR0ajZZQ1JXWXFDQWNRMjFGUWxjSVp2S2JxaEVua0EwM3pseUw2dFZXYzdXRUpaSUVCLVFSczlWUjRZNmlicVRwT2tXU3VoN3RSSFJiaURrYkJEai1qVUlaZWt5Z3dLRnIwMGJHak5TU2d4cHpVQ1RSbHl4YkhnT2NlUU0zSVEyVDlkeWxKYm4taElkLUl6TTdkZGh1S09FaDBPYndrZnFPZDY5V1o1MlhFUUUzdDd0UkJ1T1ZtMk9kVEdiRzgyNm9R?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MFdnQzUzNGxCdkxSb1pacGVneGlXNjlJbTQ2QkdtUnBqWnhSbE90clFOTjBKNkw5bXFFNkdaTEgwX09zYTRtZlgwUEg1d3ZIaURIWjY1Zw?oc=5"
     }
   ]
 }
