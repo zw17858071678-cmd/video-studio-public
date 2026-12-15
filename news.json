@@ -1,6 +1,12 @@
 {
-  "updated_day": "2026-12-14",
+  "updated_day": "2026-12-16",
   "featured": [
+    {
+      "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益",
+      "source": "勞動部全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWHRBZmRjMTdxbjVWM1RybXVKcmNuOUR3VHAtU0ctRmpld1dDcW9CSUQ5dV9TWlA4eHpfN0pxTTc0TXh4SE8zcTcyOHltLUNHTk1iMldVTkc?oc=5",
+      "daily_edition": "2026-12-16"
+    },
     {
       "title": "韩国政企携手推出全民AI服务",
       "source": "TradingView",
@@ -174,161 +180,155 @@
       "source": "香港文匯報",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tcFBtS0xQU2JPU3hueFJ4SGplaW9NU2I1aWJLWnEwMWtYYWUzZnF0dDBDTmpJUWt1T3V4MGFub3ZZcTZyaDNZa2IwQzZfYklaOWlFUzJBbktQcVdSaFo1d1hMTjVMWE10bGN5R28zSHNIb0tabjVR?oc=5",
       "daily_edition": "2026-11-13"
-    },
-    {
-      "title": "字節跳動拚AI代理賽道 擬推出類似Meta Muse的AI助手",
-      "source": "UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fOXB5UFhHUWs2MmdCTEFiX0JwWTBHVVl2eGxrdWxTNXo5WFlhSmxSU2ctSlFvalNoalFYeHI1dlB1NWM4ZDdjMlJCTEROaUlv0gFWQVVfeXFMTTIybVhUdk04dUxxNmdCWlpmS1BOWjJmdldHSlYxdUY3MFlPZFUzdXVPNVlXRlhkMm0xcmgwTTZTd1BfUEFMb29kMjJuemI1N01yTTVoQnc?oc=5",
-      "daily_edition": "2026-11-12"
     }
   ],
   "trending": [
     {
-      "title": "麗人麗粧：考慮使用人工智能軟件在優化商品描述、虛擬主播、客服服務溝通等方面實現智能化",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NVZhTEE3Q25RSWVuYkN1UjhVVkY2SU9CLWpEWnhtTkR2Z3YxLVRnS1VxT2ZiOU8wS0dMblRub3pfcnJYb0JYRFh4dDJHdFdYdW1wWjZxR2tuc0dWQUdBWmlFX0pVbm9xVUE?oc=5",
-      "day": "2026-12-14",
+      "title": "人工智能時代的美國再工業化| 西門子",
+      "source": "Siemens",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVU3eEFTNEdJNXJwOGo3TjNQUkwyZEwyUkI3SDhobkk1SThOcFBVWkFZMXJpMkNfQXhNdGJzalkyQWxSU3l5cWpRZi1OSEdqeU82a1dzNkg0WmVvTm12OWo5VFhyd1EwYU1KMUhOZGhPU00ydWlST1M5aTNlaWt5dWQ2bC11dkdnOV9iUm9lOWhIell5Nnc?oc=5",
+      "day": "2026-12-16",
       "rank": 1
     },
     {
-      "title": "Anthropic達里奧：AI滅絕人類的概率遠低於10%（C",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTlfQXpEZVZiVUFyWWJ4ci1ZX3lqMVFLQkhKVnBZaDJyZ200QXljaUYzNi0xSk41U1FuZWxCNGEtbzRSRWNJeGc0cTF1SC1CWmZfYkhVYW5wNVQxZFNHa3ZlQ1ZmRWYwSE9mRkRvVm1XYVdRODdwSkxoZ3YzSkZmRDcxWTVwUU9CS1RoMmZYQzgyYm5kakJRREE5Wk9GLTdZ?oc=5",
-      "day": "2026-12-14",
+      "title": "科技時空 - 身份認同喪失、團隊凝聚力減弱 人工智能在企業中產生的副作用",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNZlg4cDBybF9leTFvNVBqV2FJUjFyVmxPZTFjMDNNOU9nYTJTTDIzVFhQYnJNOTdxbXdyRXVhcVdUOXVXMGhfWkNTbE56ZHMxeHdkQ0FuZ3BUWlVCN1BVX0xxZkgxRXpyNnY2dm1VdDRORHdJTG5CcDlPQ1JqOGNfXzBhcWw3LTZEQ1p0TUdES0FaV09NamJwZlFBRS1JUlRQWk1jQkR1NnJxNkdJWGd2VVpjY1pyYi1RRGE2UVROcmpzWFhRZmFDaXNGTjNIQVdNazVEcS1nQXd5MjdjZXJ6bmUwREZCQnJSTG1EQ3laYnFtMGx6ZWY0eWdrWG5FdEVpQWRsWDNLdG56LWFXakp5My1keXRIcW9xQnhDUkJ2a1ItZ2pQTFRuVU5ucnJhbUhiRkNFbGxaWEZndlk4cHE2eUlmanNzNEFXTW9hNTlNUEE1VVozQTBXU3ZFRV9DT3VsbW5BTGlERnc1MjZ3YWdCYzdwZWw2aVo3UDdvbWU0M2YzYV9mVFhzVnI4MlpGNnV5OTRVYVVzalZMcEI5aVFNbHFZdEJ1czlzUFlONVZ3WHJ2TnVkV2haZGJVZmFoZnlaSFRkRlplT0xPWThMTWFpRnlobTNvZzJYb3ZUa2hQUnN5NjVVV0lSU2kzdkpvQmM?oc=5",
+      "day": "2026-12-16",
       "rank": 2
     },
     {
-      "title": "政府設立人工智能專員 透過內部及業界公開招聘",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQmNRbUh3WWpQOVc1N2dVc0hRa0RVZUFvRXFsQjNYdWJuNU8zWVpjNjBIZHBvWkdYVnFzX09IOWk5SjVtbU42VEo3X1dtNjExdmhXVENQcmF5VnZrYVNSZGxlTS1jdDNtdFFBd2F5UmZFVkt5bmZLaWZPaGNqdElKT0FBcHRmems1YTVGMnBpM01ZdDRlU2o3Z1JUTnR6RzRPRXh3OURVeVBfRGN4N2w5aHBaT0RuTXhrUHBpMl9IekI0S1gycmxpYko5c1ZoRWRLNjN0R0Jyd1pOU1p4akt6emVFOXg2VDRhdlJ6SzBDeTF5bldwbXN3SmFEME5reXZ5dTREb2NadlJyMm5BZDRBOGRTdl9CYWxBSWNvRHRGUjFOdEx1WkZFY1A0NWtja3BFM2JXYUg4eWxCMmNvbzdVbm5GVHNEeG53Rkw5SmJMUEM?oc=5",
-      "day": "2026-12-14",
+      "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益",
+      "source": "勞動部全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWHRBZmRjMTdxbjVWM1RybXVKcmNuOUR3VHAtU0ctRmpld1dDcW9CSUQ5dV9TWlA4eHpfN0pxTTc0TXh4SE8zcTcyOHltLUNHTk1iMldVTkc?oc=5",
+      "day": "2026-12-16",
       "rank": 3
     },
     {
-      "title": "數字辦擬升格設人工智能專員 整合分散的 AI 工作與數據治理",
-      "source": "unwire.pro",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzd3ljV1BtTm5yR2R5aXd5djVZRXhNeGx2dG5BNTQtc2N0Z1YwMnZwZnJnWWlxalU4VVpmZ0ZxOHk4MDBtVUgxOE5DQW9LRWg5UG9hS25kbTNHOWRUUm4xNG9XOEd2YkNtZGJj?oc=5",
-      "day": "2026-12-14",
+      "title": "為何公用事業股將在下一階段的人工智慧熱潮中受益兩次",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mT2ZhbmtzeFVHRjc4SWRMbWxKc3NmZG8wTTlyck95cFgybW45Q1JmZWRVVnQyaEFyY0Jla19ycV92QTM4eEZuZklGYjd3c0Jfb2hGb0tadw?oc=5",
+      "day": "2026-12-16",
       "rank": 4
     },
     {
-      "title": "SBS Cantonese 廣東話節目. . 總理艾巴尼斯在G20峰會期間與多名人工智能企業高層會面，尋求協助加強網絡安全防禦。 \n\n#網絡攻擊 #人工智能 #G20",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQejlPUVA4MXhrQ29SUzJvd244TER6V3VGLVoyYVVTS2ZBRU5YY010RXJEZWo3VTlCRTFoaWNyRndxbWxNMmtDNmZHclY2QmJIa21kNHBVZDdUZHBzMEQ0OXJ6UFN5M2dNTFZRdXZQaXdURVNEQWlILXU0cThna2U3WXZhSVFQbjJ3d1diejctYUJiTDJMUXc5WldOeGdQeC1PcUVQTl9KaUtXalZUQVFSanVKc05QeEpxekVBWUduckZqeTMwbVh1TVlrcC14X1NldExsNnNkMEg4SGxLRFY2SVFJZllWbUo0Yy1oWkp1NzZwN2pEX0kzSFZUdHpzT3FVY1BZZkhYNzFyak1IS2dfeGNGemZmTzJHRnRIZV92OWZoY1dXbC04a3gtMExxS0dsaEIzMW5HSkNMbktIZXlGWVhwME9oT01qdXRXWFpsdGMzV2pQV2lRcDhyZURucGdqbVdkV3pKeV9zLVRIWXdiSzRGaWJzd0JWTkR4VkN0ZzdQdlNVNWhlX3FkSlZ3RlF4NEptdi1xSFMxTEthdzJOUl9jSmJfU3lIZERjemhvaWlVTjVVQWxyTWJ2bC1NbU9MaXoyalpUT2QtTGltMW1sT0JVRWVhQkpWSWFjVFRGUk5ITGJzYUF3WFY3cUJrRlZhWnY5S0VqbGZ3ZUVJaXJsTnk3a1F6cHZRY2NQZXdiaGstSkpydUhfbmlJSFFJc3F1T2xZLXZFS3BtUFRyaHBkQ2VCSEd4czNKZDY0VzVGeThqSEpWcG4tanhEOVBXWFhxeVlFSjgxYVRWc1E5NHJZbXU4dnVCZzB3bW1tNDZ3a1pOcUVuN3o4YXVUamNsOXlHenFaSVJLcFhFUDRj?oc=5",
-      "day": "2026-12-14",
+      "title": "奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZV24xRUhFWWRHZkdUYTlOdkkxZ1JPbGcwbkdLQzBiUjVyOUhyMTZBZHg4OC1QOEthUUJRdEVoR3BFdVhXdjB0R1B2R2Myd25IM3A1Y3RLNlpOM1R1NmdsXzlxbGxJbUJXdkE?oc=5",
+      "day": "2026-12-16",
       "rank": 5
     },
     {
-      "title": "立法會會議│孫東：開設人工智能專員及前沿科技專組組長全面對接國家規劃",
-      "source": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0WkU4QXhic29zMlVNRzNhZWJUSFRTLVBiWjhFUlNNbHRxdW5PQXkwOVh5bmUxNmRudlV4Mk1VQmxDUnlwOGZrMTB1WmY3MEpvcEhGT1hRVkFZQmpHbGJxMWpaWVpoQ0lCclVTLV9CSnNSdDd4YzRV?oc=5",
-      "day": "2026-12-14",
+      "title": "能源股集體走強，人工智能股走勢分化——2027年的投資機遇何在？",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lUWE44Z3FIY19vVHFpaWVGaDhObDJMMDYtOW1NOENtdmNlN2dtX3pvbmY1S0dNLVV5YjQ4TkRBY0VvZWh0dWR5dE84U1htUVMyTnBVbU10MmxPanI1bllRdE95RGlsaDhLb1NKSkJaSGc5cDVRSFZCSE85TVB6NmFJbWtRcHN5TXctbXcyVGhiRmJZTlphd1BORldRcVZiY2JZQWRkYXVaOFNqd0hDRFdtdw?oc=5",
+      "day": "2026-12-16",
       "rank": 6
     },
     {
-      "title": "人工智慧蓬勃發展 卻正在重創其他經濟領域",
-      "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kOUlLR3FoT0huS3hSQllIQjRfaWlDOUZjS25DRmZvejhhR1JaUm9QRGVNRmJ5X0hDdmpUQ1JQTWdtU2FKVlU3UF9uNFlRRjBDdlpBTE13SQ?oc=5",
-      "day": "2026-12-14",
+      "title": "歐洲股市周二中午下跌 人工智能憂慮在甲骨文第二財季業績勝預期後仍持續",
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHV6M2tSbmlMcnVXTDdMV3lzanllMllqOE9NeVNCMWRHcVZkV1pTeHdXUmJMaEhsOUs1cVRpN2VDLXY0VFVBVFRpcDB1Q0luR1pVd0VYUkxMZHhQMlphVUhyaVpLQnJjUUxqSi16VGphc1locDFOWXlsV2tUYXUxc2tFclpLRjNIZ3FZ?oc=5",
+      "day": "2026-12-16",
       "rank": 7
     },
     {
-      "title": "股票：偏鷹派的聯準會和對人工智慧的擔憂推動股票普遍拋售——德意志銀行",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYzRMWnVzRl9rTDhIZjBDT1BKRURndXpTNGoxbTUzNVhmXzVOZEZuRkJmVEIzNDRGNUU2NXZFbFYtaXNnV2VTOXByU21HeFNQYmZYSkhKVnNpZ0xIdWFTVUFRQjEtSURyV0Zha3RKcWRsV1NmUmNIdmYtdDAxdU43V0VWVXpuV0tZSl9JVTk3OFRqbDEybkRmeTRsbU1tOVJabUgyUENyWjJKTGJ0STFwWHdsLTB6UjU2Zm44TXdWaWMzbjQ5ZzllcXpKSHA5eWVoWERpSWxrX0NEemZzVnhtdzNIeFEwa1FYc2c?oc=5",
-      "day": "2026-12-14",
+      "title": "AI怎麼變成SI？G20公報草案採用川普偏好的說法 一行註腳道出原因",
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPM1kwMWZjX2Z3Vmx6dGhUYnNUWGthbHFWQTVyQUUzd1ZjVHdqemdqakFKUjdaMkRvcU1Jel9LZGZiLWZULXFwaHJleDZaRUliWHhTY1JfY24teEsxdHMwN19xQUFaMjVreWRjYWhpUk1mbzFQSDlCcll1REc5WGpvMk83X1VQNzNXS0p5SGNpSExwcG9tSkk0YWIzYkdXN2tyTjBwY1ZVX3A5UzVQTVVpazBjMjVGUnhLdl9RYlpjYWdBT1BSQ1RVUHFzSkdGa3AxM2wtZzNtYmQxUXg0RVp1dDJ3RFVkcTQwTGVUeXJSYmU3NDM5alRKSVZPWXo1RHpPZnJaTmhpRW9sYzIxTkdqOXZXZVU4VGZsUmZIcFdWVE1Vb2tGMkdqMTBVZzBFX0FQdER6VVZkNnlzVEIteHc4bVA0ZDYtUzBlUGM1U1NKUEJpeW9EWXV5V3ZabnltNUhPbUwtWUtMUmd6VkhlYjFkRXFxaTlPUlhGYUwwelA5d25jT0otV3lvblR3?oc=5",
+      "day": "2026-12-16",
       "rank": 8
     },
     {
-      "title": "立法會研設人工智能專員 孫東： 須兼顧戰略及統籌繁瑣工作",
-      "source": "巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPb19ycGZLZ0pBenRoOUgzNXh4SXJ4aWRVbnNPdmNjWEg1Uk1uQVVtRElsUlNKclRveGdoajdRRy1CRGRxUElRWkhYdnBWV1FqVDloSmd5bUNqVnk5Y0kwcmRHODFjaGZtQTdIa1puU3ZtMTRCeG1hMlNxaWZfMEVNUEVQclg3STloUk90V2x6eVVfblJGQXh3UGdXcGtwLXBTSElXRVN3WnRrQWZHNFJqLXF0eVdLOE5YRlFiWW1PZXI3c1pOWmw1YWc3WWNLeWFQNS11MkxwT3AxZnBiR3RtVlJtbW1jX2YzR0dRN05XVVc1ckRGRFkzenFmUXF5V0dyRi0wUzRXUDNKeVZTeHhOWEtodnRrS3JrbHA3UHpxMmJUQU1MRlp6M2V3QnNuSlZCTnh2eVNkQ014YlJCX3ZZWU93ZFUxRUZ4RHVSYUxVQVU0bUFfcEJoTXJLc3BjbDYybFBVZHByQWd3Sk1VMVhV?oc=5",
-      "day": "2026-12-14",
+      "title": "京東：人工智能原生應用或將取代採購平台“貨架”--經濟·科技--人民網",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZTVBrTVp0a0oxbU5lLUNaQVMwb29NUXR0WWt4OEhtaUhmTVlJNFVTZUdoU0luZWZZRXFQcTZ1RHNfeGJTb3c3bk53cnZnUDFYUmNoeFhZanN0b1I4alE2eWtyVE5aYjRlRDhUWENZREpXbXpr?oc=5",
+      "day": "2026-12-16",
       "rank": 9
     },
     {
-      "title": "《大行》美銀證券降博通(AVGO.US)目標價至425美元 反映人工智能資本開支逆風",
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0dVWGgwNzFGZnhqWS1peHI2N1B5dHlfOHIzMlE5MUpabXI4TzVuQUlsU01xN2NUTXptMDBLcjdFTXNBYzZhTE51UGc0bzdERV9Jb0dsSjBEek43S0RaanBrdmFfU3lnOGs4Y1B4Wndma1Q2VWZJMFdvTnUzd3VaUEtpcy12SXpXWDJ3?oc=5",
-      "day": "2026-12-14",
+      "title": "Cemvita發布VITA 人工智能平台個案研究探討工業生物學應用",
+      "source": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbGJYRWstcWRyclc4Ymlob1NiVS1sVE0tTUQwblhZc3FiY0ZFSnNkcGJRWVZDcUxCUmpTN2N5bVdydENVeUVVZ0RERUFnbi1sTi1RblAzZVRnYlMydWpGX09tRDYweHlTR2R1VzFNa0ducEp2SWUwSWRYMG9XTWxseTd2TElzZU9OcTE1V0s0UmluVlhEQjhMODFtUWx6Y291b1Bidk11WHNNZXRFLUZ6aWhxbXhXVk1BdXJuR0szUzZ0ck92YTF5bzFkd2xyM0dGWURmaERDTjlHdk9MM0l2YWFzbmNDVXJ6YW03VWZyS0ZySkJ2aFBOZmNRcHBpTkVzaW5ROGU1OWF6c0QyVkd1SHVobnVZRVVRc2RJM3NKR1IyTElPZmpXcE1jSVhIaENHakd3Zmc4R2JJT000MWJqTm1qUWFkNmR0eTFRdFQ4V1ZCb1dpYTNlY2w2T2tWelFXOVJxZzhR?oc=5",
+      "day": "2026-12-16",
       "rank": 10
     }
   ],
   "articles": [
     {
-      "title": "麗人麗粧：考慮使用人工智能軟件在優化商品描述、虛擬主播、客服服務溝通等方面實現智能化",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NVZhTEE3Q25RSWVuYkN1UjhVVkY2SU9CLWpEWnhtTkR2Z3YxLVRnS1VxT2ZiOU8wS0dMblRub3pfcnJYb0JYRFh4dDJHdFdYdW1wWjZxR2tuc0dWQUdBWmlFX0pVbm9xVUE?oc=5"
+      "title": "人工智能時代的美國再工業化| 西門子",
+      "source": "Siemens",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVU3eEFTNEdJNXJwOGo3TjNQUkwyZEwyUkI3SDhobkk1SThOcFBVWkFZMXJpMkNfQXhNdGJzalkyQWxSU3l5cWpRZi1OSEdqeU82a1dzNkg0WmVvTm12OWo5VFhyd1EwYU1KMUhOZGhPU00ydWlST1M5aTNlaWt5dWQ2bC11dkdnOV9iUm9lOWhIell5Nnc?oc=5"
     },
     {
-      "title": "Anthropic達里奧：AI滅絕人類的概率遠低於10%（C",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOTlfQXpEZVZiVUFyWWJ4ci1ZX3lqMVFLQkhKVnBZaDJyZ200QXljaUYzNi0xSk41U1FuZWxCNGEtbzRSRWNJeGc0cTF1SC1CWmZfYkhVYW5wNVQxZFNHa3ZlQ1ZmRWYwSE9mRkRvVm1XYVdRODdwSkxoZ3YzSkZmRDcxWTVwUU9CS1RoMmZYQzgyYm5kakJRREE5Wk9GLTdZ?oc=5"
+      "title": "科技時空 - 身份認同喪失、團隊凝聚力減弱 人工智能在企業中產生的副作用",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNZlg4cDBybF9leTFvNVBqV2FJUjFyVmxPZTFjMDNNOU9nYTJTTDIzVFhQYnJNOTdxbXdyRXVhcVdUOXVXMGhfWkNTbE56ZHMxeHdkQ0FuZ3BUWlVCN1BVX0xxZkgxRXpyNnY2dm1VdDRORHdJTG5CcDlPQ1JqOGNfXzBhcWw3LTZEQ1p0TUdES0FaV09NamJwZlFBRS1JUlRQWk1jQkR1NnJxNkdJWGd2VVpjY1pyYi1RRGE2UVROcmpzWFhRZmFDaXNGTjNIQVdNazVEcS1nQXd5MjdjZXJ6bmUwREZCQnJSTG1EQ3laYnFtMGx6ZWY0eWdrWG5FdEVpQWRsWDNLdG56LWFXakp5My1keXRIcW9xQnhDUkJ2a1ItZ2pQTFRuVU5ucnJhbUhiRkNFbGxaWEZndlk4cHE2eUlmanNzNEFXTW9hNTlNUEE1VVozQTBXU3ZFRV9DT3VsbW5BTGlERnc1MjZ3YWdCYzdwZWw2aVo3UDdvbWU0M2YzYV9mVFhzVnI4MlpGNnV5OTRVYVVzalZMcEI5aVFNbHFZdEJ1czlzUFlONVZ3WHJ2TnVkV2haZGJVZmFoZnlaSFRkRlplT0xPWThMTWFpRnlobTNvZzJYb3ZUa2hQUnN5NjVVV0lSU2kzdkpvQmM?oc=5"
     },
     {
-      "title": "政府設立人工智能專員 透過內部及業界公開招聘",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQQmNRbUh3WWpQOVc1N2dVc0hRa0RVZUFvRXFsQjNYdWJuNU8zWVpjNjBIZHBvWkdYVnFzX09IOWk5SjVtbU42VEo3X1dtNjExdmhXVENQcmF5VnZrYVNSZGxlTS1jdDNtdFFBd2F5UmZFVkt5bmZLaWZPaGNqdElKT0FBcHRmems1YTVGMnBpM01ZdDRlU2o3Z1JUTnR6RzRPRXh3OURVeVBfRGN4N2w5aHBaT0RuTXhrUHBpMl9IekI0S1gycmxpYko5c1ZoRWRLNjN0R0Jyd1pOU1p4akt6emVFOXg2VDRhdlJ6SzBDeTF5bldwbXN3SmFEME5reXZ5dTREb2NadlJyMm5BZDRBOGRTdl9CYWxBSWNvRHRGUjFOdEx1WkZFY1A0NWtja3BFM2JXYUg4eWxCMmNvbzdVbm5GVHNEeG53Rkw5SmJMUEM?oc=5"
+      "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益",
+      "source": "勞動部全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWHRBZmRjMTdxbjVWM1RybXVKcmNuOUR3VHAtU0ctRmpld1dDcW9CSUQ5dV9TWlA4eHpfN0pxTTc0TXh4SE8zcTcyOHltLUNHTk1iMldVTkc?oc=5"
     },
     {
-      "title": "數字辦擬升格設人工智能專員 整合分散的 AI 工作與數據治理",
-      "source": "unwire.pro",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzd3ljV1BtTm5yR2R5aXd5djVZRXhNeGx2dG5BNTQtc2N0Z1YwMnZwZnJnWWlxalU4VVpmZ0ZxOHk4MDBtVUgxOE5DQW9LRWg5UG9hS25kbTNHOWRUUm4xNG9XOEd2YkNtZGJj?oc=5"
-    },
-    {
-      "title": "SBS Cantonese 廣東話節目. . 總理艾巴尼斯在G20峰會期間與多名人工智能企業高層會面，尋求協助加強網絡安全防禦。 \n\n#網絡攻擊 #人工智能 #G20",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQejlPUVA4MXhrQ29SUzJvd244TER6V3VGLVoyYVVTS2ZBRU5YY010RXJEZWo3VTlCRTFoaWNyRndxbWxNMmtDNmZHclY2QmJIa21kNHBVZDdUZHBzMEQ0OXJ6UFN5M2dNTFZRdXZQaXdURVNEQWlILXU0cThna2U3WXZhSVFQbjJ3d1diejctYUJiTDJMUXc5WldOeGdQeC1PcUVQTl9KaUtXalZUQVFSanVKc05QeEpxekVBWUduckZqeTMwbVh1TVlrcC14X1NldExsNnNkMEg4SGxLRFY2SVFJZllWbUo0Yy1oWkp1NzZwN2pEX0kzSFZUdHpzT3FVY1BZZkhYNzFyak1IS2dfeGNGemZmTzJHRnRIZV92OWZoY1dXbC04a3gtMExxS0dsaEIzMW5HSkNMbktIZXlGWVhwME9oT01qdXRXWFpsdGMzV2pQV2lRcDhyZURucGdqbVdkV3pKeV9zLVRIWXdiSzRGaWJzd0JWTkR4VkN0ZzdQdlNVNWhlX3FkSlZ3RlF4NEptdi1xSFMxTEthdzJOUl9jSmJfU3lIZERjemhvaWlVTjVVQWxyTWJ2bC1NbU9MaXoyalpUT2QtTGltMW1sT0JVRWVhQkpWSWFjVFRGUk5ITGJzYUF3WFY3cUJrRlZhWnY5S0VqbGZ3ZUVJaXJsTnk3a1F6cHZRY2NQZXdiaGstSkpydUhfbmlJSFFJc3F1T2xZLXZFS3BtUFRyaHBkQ2VCSEd4czNKZDY0VzVGeThqSEpWcG4tanhEOVBXWFhxeVlFSjgxYVRWc1E5NHJZbXU4dnVCZzB3bW1tNDZ3a1pOcUVuN3o4YXVUamNsOXlHenFaSVJLcFhFUDRj?oc=5"
-    },
-    {
-      "title": "立法會會議│孫東：開設人工智能專員及前沿科技專組組長全面對接國家規劃",
-      "source": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0WkU4QXhic29zMlVNRzNhZWJUSFRTLVBiWjhFUlNNbHRxdW5PQXkwOVh5bmUxNmRudlV4Mk1VQmxDUnlwOGZrMTB1WmY3MEpvcEhGT1hRVkFZQmpHbGJxMWpaWVpoQ0lCclVTLV9CSnNSdDd4YzRV?oc=5"
-    },
-    {
-      "title": "人工智慧蓬勃發展 卻正在重創其他經濟領域",
+      "title": "為何公用事業股將在下一階段的人工智慧熱潮中受益兩次",
       "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kOUlLR3FoT0huS3hSQllIQjRfaWlDOUZjS25DRmZvejhhR1JaUm9QRGVNRmJ5X0hDdmpUQ1JQTWdtU2FKVlU3UF9uNFlRRjBDdlpBTE13SQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mT2ZhbmtzeFVHRjc4SWRMbWxKc3NmZG8wTTlyck95cFgybW45Q1JmZWRVVnQyaEFyY0Jla19ycV92QTM4eEZuZklGYjd3c0Jfb2hGb0tadw?oc=5"
     },
     {
-      "title": "股票：偏鷹派的聯準會和對人工智慧的擔憂推動股票普遍拋售——德意志銀行",
-      "source": "FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYzRMWnVzRl9rTDhIZjBDT1BKRURndXpTNGoxbTUzNVhmXzVOZEZuRkJmVEIzNDRGNUU2NXZFbFYtaXNnV2VTOXByU21HeFNQYmZYSkhKVnNpZ0xIdWFTVUFRQjEtSURyV0Zha3RKcWRsV1NmUmNIdmYtdDAxdU43V0VWVXpuV0tZSl9JVTk3OFRqbDEybkRmeTRsbU1tOVJabUgyUENyWjJKTGJ0STFwWHdsLTB6UjU2Zm44TXdWaWMzbjQ5ZzllcXpKSHA5eWVoWERpSWxrX0NEemZzVnhtdzNIeFEwa1FYc2c?oc=5"
-    },
-    {
-      "title": "立法會研設人工智能專員 孫東： 須兼顧戰略及統籌繁瑣工作",
-      "source": "巴士的報",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPb19ycGZLZ0pBenRoOUgzNXh4SXJ4aWRVbnNPdmNjWEg1Uk1uQVVtRElsUlNKclRveGdoajdRRy1CRGRxUElRWkhYdnBWV1FqVDloSmd5bUNqVnk5Y0kwcmRHODFjaGZtQTdIa1puU3ZtMTRCeG1hMlNxaWZfMEVNUEVQclg3STloUk90V2x6eVVfblJGQXh3UGdXcGtwLXBTSElXRVN3WnRrQWZHNFJqLXF0eVdLOE5YRlFiWW1PZXI3c1pOWmw1YWc3WWNLeWFQNS11MkxwT3AxZnBiR3RtVlJtbW1jX2YzR0dRN05XVVc1ckRGRFkzenFmUXF5V0dyRi0wUzRXUDNKeVZTeHhOWEtodnRrS3JrbHA3UHpxMmJUQU1MRlp6M2V3QnNuSlZCTnh2eVNkQ014YlJCX3ZZWU93ZFUxRUZ4RHVSYUxVQVU0bUFfcEJoTXJLc3BjbDYybFBVZHByQWd3Sk1VMVhV?oc=5"
-    },
-    {
-      "title": "《大行》美銀證券降博通(AVGO.US)目標價至425美元 反映人工智能資本開支逆風",
-      "source": "AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX0dVWGgwNzFGZnhqWS1peHI2N1B5dHlfOHIzMlE5MUpabXI4TzVuQUlsU01xN2NUTXptMDBLcjdFTXNBYzZhTE51UGc0bzdERV9Jb0dsSjBEek43S0RaanBrdmFfU3lnOGs4Y1B4Wndma1Q2VWZJMFdvTnUzd3VaUEtpcy12SXpXWDJ3?oc=5"
-    },
-    {
-      "title": "數字辦擬設「人工智能專員」 孫東：提供最權威AI意見",
-      "source": "singtao.ca",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOHdNaDBFeURXTGdjOFRGZFhncFRnUzc1S1NFbTc3TGFqTE83c0NkbEhLLTZvSVA3bmNVc1Rya2hDUlBXQ0lic3JzNkEyWFkxS1Z0Y0Z6Z1RUcExtcDJzRWoxNUhvaDBEZ2VvZUllcGZpSHBLLU5KeG1RMzdNcVBjcDZNZ1k2RkRNM2todDRPT2pMbWtDMWZFOUdJZ1NJZGJ3SHY1c1ZnR0tyWVBPVjc0N25Ca2poQnRLR2Rvc2g5ZDdhSzRmNU5EdlF5cGx1RWcwN3lnNG5TZ3R4a0Q4UWw1VW5qR2ZpT0I1ajBfNVlnVURGMHQ2WDhv0gGKAUFVX3lxTE9vaXc3aUl3VXVyNEZ0cTQ4LU5aU1hDSmF2NEJGV2QtbjRUVkR3SHp5Zl9CTEY1MzdkRkVaT19KTGE4TVBxaVJOOHhaZVF3VnhoZG9fbmluVG5pbm83SHpGT3U1d1ZrQ0hEclBzODV5c3JzLUViM2haLVNqaWxqZHJCOExmTlN5NzNXQQ?oc=5"
-    },
-    {
-      "title": "政府擬設人工智能專員 孫東：須兼顧管理細節及戰略前瞻性部署",
-      "source": "橙新聞",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQSVVqaklOempDbTc2Q3NLaUdhZ2Rnbl9nTWhtRVBBU2xJaUlfeWc0QnFfYUNhczNURkFscDBoNVpudGlJQ3pFVHoyRFNJVVBVa1BVcngtSGFoYlhsVUFKM2lHZWpSMGlXeVpLczhib2M5M1FDU2hfTTg1TGNwbktoWEpSZGpNSlZ4akJsbGQ2NTh4NVREelZsME9Mb0NQYjBwbjFTRmd2NjliaHNJVmJyV2NLdUQyRElXR3NUTlVLUkxoS2JfOVNOSEVLa1F0ZDRSQUUweFFrTFhLZV80SENxTlF6YWU1cmk0NnI3MkRKUVY5TVh1ZE5vcF9iMnA1TXlmaEF4aUlGeHZSVWVVbDN4WmxyTUItTWRDMjRETlBNUWszOVc2TmVXQ2lHNlFqNnUwa3Z4WEhlYWphbnQtQm9YSDAxRXlDWkpDMmMxblBPRy1GaWd0TkZFSWFxLS1qWElzYUtnZUdmRDUwYTJqQnhueU5haWV3Z2ZWVUxTXzJES2MzdzZNckxRdExDUW81ckthb2hPTlI4eWczQkh0aUdfd0IwdEI?oc=5"
-    },
-    {
-      "title": "澳洲頻遭網攻 總理籲人類須掌握AI主導權",
-      "source": "大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMGFaQ2gtQXVRZXFUV2lPVUdVX0ZzdTdRdHpZeHI0Q3M4VkhQamVUUllUZ1AybFEyYm5Xajl4MzVvNl9rdWRvU3c1Qlc2d3ZocnNYR19RRzlfMnJIa1JxZ0Rn0gFnQVVfeXFMUHFyWW45cVI1RUtmQkEyemk1b0tFUEY0MDQtbE5NODRUYmZNU2FvQkNrR0FCbEJSanRyZl93T2pmOVJsV3dWV2JVN1NrN1RoRFVTRUd6ZllrR083SUVNejNpc1J4dExJaw?oc=5"
-    },
-    {
-      "title": "韓國將透過簡訊、電話及應用提供智能體AI服務",
-      "source": "鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hN1p5N0pBVUd5WGFDXzFOWXRIU0UyWTlqUUF0TmpBZlRidFBINlZVYlE5S29uMEx4cjVkR3I5cU9JSTdZRjcxTG41Yw?oc=5"
-    },
-    {
-      "title": "黑石聘請BCG的金達爾領導亞洲地區的人工智能部署——彭博社",
+      "title": "奇安信人工智能科技（北京）有限公司榮獲“格隆匯金格獎·年度卓越AI商業化企業”",
       "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrZG41T0x4dkEwZ0c1M2pQWXpQVkE2ZDF4dVYwR1U1cTBNWnkzekJsUFFQQmw2TnlJU3o4Z0VucDlpUUlRVVRpWmhYX3dLVVFpTWxPaXQ0dVFXcUVRZmhOLWw4eHhEbW1OVU9oMjNGbFVxbURPQ3lr?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZV24xRUhFWWRHZkdUYTlOdkkxZ1JPbGcwbkdLQzBiUjVyOUhyMTZBZHg4OC1QOEthUUJRdEVoR3BFdVhXdjB0R1B2R2Myd25IM3A1Y3RLNlpOM1R1NmdsXzlxbGxJbUJXdkE?oc=5"
+    },
+    {
+      "title": "能源股集體走強，人工智能股走勢分化——2027年的投資機遇何在？",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3lUWE44Z3FIY19vVHFpaWVGaDhObDJMMDYtOW1NOENtdmNlN2dtX3pvbmY1S0dNLVV5YjQ4TkRBY0VvZWh0dWR5dE84U1htUVMyTnBVbU10MmxPanI1bllRdE95RGlsaDhLb1NKSkJaSGc5cDVRSFZCSE85TVB6NmFJbWtRcHN5TXctbXcyVGhiRmJZTlphd1BORldRcVZiY2JZQWRkYXVaOFNqd0hDRFdtdw?oc=5"
+    },
+    {
+      "title": "歐洲股市周二中午下跌 人工智能憂慮在甲骨文第二財季業績勝預期後仍持續",
+      "source": "AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHV6M2tSbmlMcnVXTDdMV3lzanllMllqOE9NeVNCMWRHcVZkV1pTeHdXUmJMaEhsOUs1cVRpN2VDLXY0VFVBVFRpcDB1Q0luR1pVd0VYUkxMZHhQMlphVUhyaVpLQnJjUUxqSi16VGphc1locDFOWXlsV2tUYXUxc2tFclpLRjNIZ3FZ?oc=5"
+    },
+    {
+      "title": "AI怎麼變成SI？G20公報草案採用川普偏好的說法 一行註腳道出原因",
+      "source": "Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPM1kwMWZjX2Z3Vmx6dGhUYnNUWGthbHFWQTVyQUUzd1ZjVHdqemdqakFKUjdaMkRvcU1Jel9LZGZiLWZULXFwaHJleDZaRUliWHhTY1JfY24teEsxdHMwN19xQUFaMjVreWRjYWhpUk1mbzFQSDlCcll1REc5WGpvMk83X1VQNzNXS0p5SGNpSExwcG9tSkk0YWIzYkdXN2tyTjBwY1ZVX3A5UzVQTVVpazBjMjVGUnhLdl9RYlpjYWdBT1BSQ1RVUHFzSkdGa3AxM2wtZzNtYmQxUXg0RVp1dDJ3RFVkcTQwTGVUeXJSYmU3NDM5alRKSVZPWXo1RHpPZnJaTmhpRW9sYzIxTkdqOXZXZVU4VGZsUmZIcFdWVE1Vb2tGMkdqMTBVZzBFX0FQdER6VVZkNnlzVEIteHc4bVA0ZDYtUzBlUGM1U1NKUEJpeW9EWXV5V3ZabnltNUhPbUwtWUtMUmd6VkhlYjFkRXFxaTlPUlhGYUwwelA5d25jT0otV3lvblR3?oc=5"
+    },
+    {
+      "title": "京東：人工智能原生應用或將取代採購平台“貨架”--經濟·科技--人民網",
+      "source": "人民网财经",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZTVBrTVp0a0oxbU5lLUNaQVMwb29NUXR0WWt4OEhtaUhmTVlJNFVTZUdoU0luZWZZRXFQcTZ1RHNfeGJTb3c3bk53cnZnUDFYUmNoeFhZanN0b1I4alE2eWtyVE5aYjRlRDhUWENZREpXbXpr?oc=5"
+    },
+    {
+      "title": "Cemvita發布VITA 人工智能平台個案研究探討工業生物學應用",
+      "source": "巴士的報",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNbGJYRWstcWRyclc4Ymlob1NiVS1sVE0tTUQwblhZc3FiY0ZFSnNkcGJRWVZDcUxCUmpTN2N5bVdydENVeUVVZ0RERUFnbi1sTi1RblAzZVRnYlMydWpGX09tRDYweHlTR2R1VzFNa0ducEp2SWUwSWRYMG9XTWxseTd2TElzZU9OcTE1V0s0UmluVlhEQjhMODFtUWx6Y291b1Bidk11WHNNZXRFLUZ6aWhxbXhXVk1BdXJuR0szUzZ0ck92YTF5bzFkd2xyM0dGWURmaERDTjlHdk9MM0l2YWFzbmNDVXJ6YW03VWZyS0ZySkJ2aFBOZmNRcHBpTkVzaW5ROGU1OWF6c0QyVkd1SHVobnVZRVVRc2RJM3NKR1IyTElPZmpXcE1jSVhIaENHakd3Zmc4R2JJT000MWJqTm1qUWFkNmR0eTFRdFQ4V1ZCb1dpYTNlY2w2T2tWelFXOVJxZzhR?oc=5"
+    },
+    {
+      "title": "Lovesac表示人工智慧聊天機器人告訴購物者等到黑色星期五 銷售受到打擊",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mODBKa3EzT3VHcU9uYzFlSUJwenI1d1NFdHF2eUJ1MTJzRGdHUnZKU08wUHlJWmZIYmE2UXZnWFJOQnU0WlJUWEQ5NEdvRlVkTEdtWTZ5OA?oc=5"
+    },
+    {
+      "title": "OpenAI拟向美国政府提议设立新的联邦人工智能机构",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10QzRoTmVyWHg1SzRtTFhvUlNVLVY4Vlo2bGNYZHhDOWdZdk1vQzV3YjUtM2FEWVlveGlMZy1MRTdGVWRCZFVvdEM4cDUzZk00cHphQ0JDRk1vM1JoRXBzU2ljOEFUZw?oc=5"
+    },
+    {
+      "title": "調查：解放軍持續採購英偉達晶片 涉核武與AI軍事項目",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxObGlDSjhPUjVZek53Y3liWVZTSHRlUXN5UU9KZGtkWVpXRTZPR2JyQk1pazc3dHhJSmpCVHpUa2xha2dGNGtOeGkyQ1JIYzUtYnJOdm5jUklDNTRzZnJwU3RoczNCTDNzcHJJT09tb1JQOEZHMWMybThtdi1Pc0RvWUFpalM1cXlTRXl1MHV3amhnMzdZT18wVFEzd2l6U2xXNzlndU03d3hjN1RzTnlzbDVZc3dZbHR5X2k5MElVYk5XRHBPVXMxSGZ4Zzd1eTZyYVc0aF96d0VsY0NEbU53N1N4VmVTMjZURm9UcU0tRmlOR2V5T1VzbllTb21yQWlWZzloVC04MzJNNmtqcVRuTF9PMlppRUJBc2ZVeEtfTEp2SXJTMUlJcVNwcVU0NHdEMGpSRGhrTW9wcEpZOHVSdlJoUWlvU2dmdVhvRjhWbnRwMXphaWZXRTF6VHo3WVY3TXlFRTdLSU1SOFlj?oc=5"
+    },
+    {
+      "title": "德州一個 911 區如何運用人工智慧管理每年 100 萬通電話",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oUmFfc0tEdDZXZkxiQ3RhUl94TnNZRmJQSFhzRTIxU0lRSklJb1Q2OTNRRGM1UzlqTGFFemM4a2Q5Q3pDSnphdzZBenYya1NmZnYxZ1d6TQ?oc=5"
+    },
+    {
+      "title": "特朗普稱會與習近平討論AI領域的潛在安全防護措施",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPUkU3WllDN1NUWjh6anV0SGpoZjV4amxxZDZ6YXl3WjRzQ1JyQXhTNjVBZGphVGtVR2Q1a08wWGpwWHctOHltVG5GYTB4elFLWHVEWTZ5SHBzMHRGNDRzaFJPODFFeFdkSUtQeHJFb0NDQW1JTzVyYXhnNEJKTDctZ0xfUWlRdUthOXRWTWVhZzJ4T3RyWEhualJvYWhHNHI5dWt6d1FBOUtBeFVSbHEwYVh5TndqTllLcjM4NzZnNi1uVlpJc3Y2MVdsSngtdjhvUjlnU1oxYXNiX1dvZS04cnUzamh5VW5kcmZZU2pLbzQ2NE5LOHIxZnk3V3luT0h6b0ZkYjVDXzNGN0tSbmpfSFpmZHVwVWQ0c2xiekZ3Tm9BZWtIUUJJVnVjcE1DYmdDZGZ5NHRMUUJpdEZCSHlINXBZTHZQT3J3eUk3WExoY3prbGU4blcySVNsa3VGUmJQRXZ5eVVDTXNWQQ?oc=5"
     }
   ]
 }
