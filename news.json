@@ -1,6 +1,12 @@
 {
-  "updated_day": "2026-12-31",
+  "updated_day": "2027-01-01",
   "featured": [
+    {
+      "title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+      "source": "iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80TXRlRHRORmx6dU1aX2xUZkU1NjdtbG1rYkh1LWtJRl9ENVVyTXY3NUNxdFhCTjQzbGZHM3h4R2pkSThucDhyRVBTNl81QQ?oc=5",
+      "daily_edition": "2027-01-01"
+    },
     {
       "title": "金管局AI生成網絡風險專責小組發布兩刊物 助網絡防衞 灣區金融發展 - 專題",
       "source": "信報網站",
@@ -174,161 +180,155 @@
       "source": "科技島",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BVTN1cnNlRHFRMkdkZ2NLUkFXZFZvNDUtM3pmYU9uSENsY3FoMkVmSXU1T3Azb00xbDhBTjY0VnlMYWdWNE14SG16SEkweDQ4MlNyazhMM3I?oc=5",
       "daily_edition": "2026-12-01"
-    },
-    {
-      "title": "西安交大人工智能創新發展大會舉行發布行動計劃成立新研究院- 地方聯播",
-      "source": "香港文匯報",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EV2FtTG82TWxXVnlodVVsRzFiS1BDLTZiVDRXZzJuYTBITm9xTjdvajZWaTR0ZXA4LTE3dUFxNXhvRVdMS20zYXVjVFFqLUc5SElKdEFNSWdra0JHdmpYQVk4SlhGN0stX2c0QnJHYkplVGR5WjBV?oc=5",
-      "daily_edition": "2026-11-30"
     }
   ],
   "trending": [
     {
-      "title": "SpaceX工程師秘密利用Anthropic人工智能模型訓練Grok",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOczFpLXRFZUhaT2w5U3FTd0VSSC1Id2ZZdVJwWXFyS0tyaDBfWC14akNlU25PdmFudklyRkh6ekluZWNTY2luM2F2Z1FBcU1UdDBjMUJxNVB4QWNIWEduUG9IeGRFbFFFd0xSZHpJREd0OTNqYzNaMHlxeWpzb0RRQXVyMHlzeXF2SmhMTktYd3BEN1pXYjNkd3FMXzdiR01jLXl6SF9zVW9iZDNfdkJZeTFQNXRuX3AyZm5uR09PMEhhZ3FHZVhLR0dlVHV0ZzJZUTdwekdWNS1tcm5IakFJRm56dW92SjdQQkdoVDVwLXBXZUd5aGl3czVwNkQ5R1RkN2RUb0RiSzVFRnlsSWdiY21aa2RqcTd0NlRJbFR4U0hkQWkxSTZGTjd4MHgweDhYRlczTDM3MFVQSlFNVWtiUEtVak56NllNcTNWN25tZzE?oc=5",
-      "day": "2026-12-31",
+      "title": "想確保你的商家資訊不會被人工智慧埋沒？AEO 專家提供 3 項建議",
+      "source": "Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZU55ZEVCYVc3RnBjNTlMTzZvR1FscmVLX1dTbDI5NzJqQVFrOHdYemh2SkV3VGJlaEVUMXlnbGp3SmJYR0JsUFRUQ1ViWjZlcFpLSG4zbw?oc=5",
+      "day": "2027-01-01",
       "rank": 1
     },
     {
-      "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI主管致歉",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNHM1bDVXZmd5TkNWYjByWDNfSk83VTQxbTh4Y3prckFRejZvc0c5eTZGc3ZsV01oU3d4QW1JcmRXQWFocEZDNTlFV2NBbVFrNmtjZ1FCeklKY05MMGM0enNiYUE0WFXSAWxBVV95cUxOakpJaG9XX1ZPRUtqNHFZSnQzSzJMWEFEeGJKZ1FDaHhfd3FWSkw5ZDctbjBpM0QtVHhTX3JvY3Foczg2Z2dVSzdET2MxM3huaXhKM19IOTBjZW04NnV5RTZfdzZsTklicnVUNkE?oc=5",
-      "day": "2026-12-31",
+      "title": "“人工智能切爾諾貝利”初現端倪……政府和企業做好準備了嗎？",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaTRKS2ZjT203cU9ERzk2bHNQcEx5TWotV05mNnRILWF1T3BoWmQ3aTRyWHJ6OUFKSHRMWVFKN1VSX2ZXeFhMX2NqOTBIdE15cUdBdXRUa2xjQjVNRmVpYkxDVjhpZw?oc=5",
+      "day": "2027-01-01",
       "rank": 2
     },
     {
-      "title": "「人類真愚蠢」 Meta AI負責人道歉了",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1adGI5UTJ2UXNrVm5wUFQwRGphbDdYeDJzcVJQSzdWbXJobVdLeGhEWWVieUxHbmlRTFhUaWExVzBaWFdEOUVZMjcwNE9UVVBwb0ZFSlVJZ1lNNmNxbWxn0gFkQVVfeXFMTTRHbjhyYXplMW5vbEVQU05TaGxtMHlKS3F4ZE92XzdXVldCMUNxX1k3ckIxeDdjQUJodVdXaFloZjRUTl84ZGplakRNbnpKUUVCTUdWWVZvRFBUZ3lQNEprZm9PNQ?oc=5",
-      "day": "2026-12-31",
+      "title": "健康時間 - 人工智能給健康建議，真的可靠嗎？",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPNk5fc05fTmdvZS1RQnJGZXROQ1A4NDFQdXhyZS1rNGZXS0REcXYwOV9zN015bUJucTlFdUZMN2d1ZWFHa042UWlMMUpPYXh4SFJjZ2lQV2xJc3JRZkI3UHBPNjNaaVh5d2NVUVllbmhHWTFyOVk5cnRsaVZxaVFaMWNYWUJzVHZ5M25pUkV5R2FwNUdFa2FSeFdldG15UUY5X3A5NlZ2RlE4NVMxQWxNOFRpLU9xS21NVEcwSXZlNDRFYVV6SmhWS0JZakNzLTNsdkVuS1UyRW5ScjhTazJyRWRNT2pGeUE2Qy1qaVdYT1N4SGVMWElPeDRRMjc1RTNsYkJEZUlMa1BFbWFUNW5MZGlHMFpQOUxxSTkxaXljY0s0MlpDaGpwQzNpS0tzTUtDWmRkNDVGZ2o2LUk2TS1abjQ5MG9lQlIzZGJKUU1QeWpmYjF2bmdmbzFieGs?oc=5",
+      "day": "2027-01-01",
       "rank": 3
     },
     {
-      "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iOURSMFZZb1Vvb1hFcWtJSnZUZS1WVXJCaGU4UnE0Z0tuODRQcXJwMmd0cW4xbkU3NkhFb0d4SW1hVTktckhZbEN1QTlzdXBSeVlaOWdjYl84Smx0RU1tY0c2UFZOUQ?oc=5",
-      "day": "2026-12-31",
+      "title": "印尼人工智能發展：數據中心以外的商機| 香港貿易發展局經貿研究",
+      "source": "HKTDC Research",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZS1GbVBtMkppdm1BbW5yYnNqZ01wNWJacUdtbVpUTDFkcTktRmliY2pXR1ZvZl84QkI5SlNRaEZyaks1R3o0dDFQdHJrdHJUY0RzcnZoa2sxR0plNTNXWkhn?oc=5",
+      "day": "2027-01-01",
       "rank": 4
     },
     {
-      "title": "Verizon執行長：人工智慧代理將需要各自的方案",
-      "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42azFUTWQ5RFVBVE1qSjI0Vklwcml5ZmNYV2oyYW9OWEt6eWp4YkVvWGI1WU5fbDdPTzBxWDRTVVVWdE1pVjVkYXlMMl9ZQVNkUkpacnd3VQ?oc=5",
-      "day": "2026-12-31",
+      "title": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "source": "電腦廣場",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc09qbzFJY1I3Um1BdjVaTGUtZXRsWXN5OUhaTWswbG5nbFpfUjZlZzlzVkFwVWZNNkJOUGQzUTRENHZ0U0kwU0hGdTUyTWRabE42QWY5d2V2UEhYUFpqcEd1Xy1ITklQRFhGOWpzYzk5bEFlRHBZOXI2enEzSzk3M1NIY2I0aGFzc0g2ZVB4Zi16dFM2NmgtYloyUjYxaXVkV0RYZkI4RQ?oc=5",
+      "day": "2027-01-01",
       "rank": 5
     },
     {
-      "title": "SpaceX和特斯拉據悉已無法使用人工智能公司Anthropic的AI模型",
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFR2S1gyNDhUOFlUZTZqVTVhTk03OXhuaFdrTFNuMWE1OVdlakhSYTNOXzA1RHhObGxHM1RILURQVWwyNFVieFBpVm1Cam1WTmJuLThVSUh4MGlXRGtlc3o2WDBtOG1oWUY2djZibThxVjF2NHNYeFdRNWRzUENtdS1sejZfVEFpcnc?oc=5",
-      "day": "2026-12-31",
+      "title": "2026 AI 改變世界的 15 個瞬間",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZXdPWE5fSnRSNXA2VENKUnlzVm5fdmJ4RS1GU3l6UFlvOVN6S2ZHbnFEa19XcWRieXMwN0hHeE41MkN4b2gxOHZuakJIQVU?oc=5",
+      "day": "2027-01-01",
       "rank": 6
     },
     {
-      "title": "寫給 AI 代理時代的兩條安全之路：Rattle 與 Blood 誰更適合未來？",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93V0hMX2RpYU5ULXRfbXlkTmpmZmFZcHh4ZVJlTDdpYWZFMEFEVFo3V2JNeG1WdVZVbl9LNmtMNHUzX010Sk45N1doLU5zdUVJTFJpOFZnaldmNENnaWfSAWNBVV95cUxOSnFGcV9mZGNlR05yYm1xN2hZTzZvdHluS1gzYUdHRHZmV3Y3SEtmUGNXLU1GQ1RkNFh3WjFMV1RDMjkyYzEtVzJmOUZYZkdvQ1VNOGxtd3AzRjFycFQtSHlkWlU?oc=5",
-      "day": "2026-12-31",
+      "title": "中方：人工智能不是少數國家和企業的專屬",
+      "source": "中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pajRnWGJSSVNjdHhOX3pVaXZFdjh4ZW1oRWMtM0wxeUp6WWNtcEM1UnVidHllSlBQQmkzb3FjazNUdzlQLXVndkVCWTcxYlRSeWxoX2F3N2U0cHVTVzhEanVR?oc=5",
+      "day": "2027-01-01",
       "rank": 7
     },
     {
-      "title": "AI進展太快！美國政府再次敦促企業加快向後量子密碼遷移",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUhkX2stNkdJQXRPWFdNalNZTzZESHRnZzFlbEptcTV6WUh4enRUcmJ4U0NVWUxaQmJyM1BYVmdpMHBIOHN2cFlaVmFNMWt3cmZWaTY4NmxjM3pYWkRRNVpyQnJ6ZHJ6eHZFc1RlTjc5dUVxSW1MdTlLYTQ4bDJsUWJRVy0wS2QwNm1leDlYaw?oc=5",
-      "day": "2026-12-31",
+      "title": "泉州泉港區舉辦“人工智能+”產業對接專場活動",
+      "source": "人民网-福建频道",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VGhtVzQxYjFYU051YmYtb1NpM21hWlhtOTZRYWxqWFo4a1BMM1NzeUU0enpPM2ZmQ3dMeG9tM2pMSGJ6aEN4ZG9mSDk5Rk42Y2ppdTdvOWExaVU0dmh2VzNLalNSRjdYN3lFNk8ycDI?oc=5",
+      "day": "2027-01-01",
       "rank": 8
     },
     {
-      "title": "谷歌也遭黑客攻破……先進人工智能模型“傑米奈4”代碼被竊取| 東亞日報",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTmJUQXZEMzk5Vk04RE1rSEJzeGY3cFBrSGxyQjU5OUpXVGVGenBfMWkzWkRqNUM2cU5famlESGJ5dGZTMzZ4ZEFQTUg2bEc2aWpLRElid0NKQmltOXRGNUxxc2M1dw?oc=5",
-      "day": "2026-12-31",
+      "title": "AI 時代的殘酷真相：當工作越來越「速成」，你的下一個工作是什麼？",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0R1lkTHhEVzJIdnV5YWM2Q21TWFVZMi1iTXdGTUpYUHZPZkZwd3ZKdGNDaDJyU2xUQmlhMy10SFFjaTFsMmFROEhIZnppU3ZrdmtsNjFQaGtOTHU1alHSAWNBVV95cUxNT1JhNXVsSXFDX29kNXNRN19zeVExNlo1MWRSOXBfNDhUR0dEQkpPOWJyTHA4SFl2VGVKYkVFMUhrTFd1Q1dDOWhYSElEV2R4b0podW5OSWJnay1EdVY2VDdROGc?oc=5",
+      "day": "2027-01-01",
       "rank": 9
     },
     {
-      "title": "AI會產生人類無法掌控的自我意識嗎？",
-      "source": "中國評論新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DT1l6WXhseVBhSG5tZktkbUZzdnZqZ2p1MmsycXJwQU54bzdVQ21JUDczeW43b1Byc1BOakhCU05uVEpSWlRxcGIyd0xhZk94c1UwYUs4Sm15SXgtbE9wbWRB?oc=5",
-      "day": "2026-12-31",
+      "title": "谷歌確認兩款人工智能模型代碼被盜",
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fTURCX29YUW53WHFGM1VPcHNnLWYwMUx2Rk1jXzQtbVpZTGJvUndCa284bTlxTFl1UFZnSGRvcUM2ZGI2cTVKWDlzX0ppVjJhWGFsREpDUDdYY2Q1X3dQLThqZnRUbkcxVkFIOGlha3hLQ1lC?oc=5",
+      "day": "2027-01-01",
       "rank": 10
     }
   ],
   "articles": [
     {
-      "title": "SpaceX工程師秘密利用Anthropic人工智能模型訓練Grok",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOczFpLXRFZUhaT2w5U3FTd0VSSC1Id2ZZdVJwWXFyS0tyaDBfWC14akNlU25PdmFudklyRkh6ekluZWNTY2luM2F2Z1FBcU1UdDBjMUJxNVB4QWNIWEduUG9IeGRFbFFFd0xSZHpJREd0OTNqYzNaMHlxeWpzb0RRQXVyMHlzeXF2SmhMTktYd3BEN1pXYjNkd3FMXzdiR01jLXl6SF9zVW9iZDNfdkJZeTFQNXRuX3AyZm5uR09PMEhhZ3FHZVhLR0dlVHV0ZzJZUTdwekdWNS1tcm5IakFJRm56dW92SjdQQkdoVDVwLXBXZUd5aGl3czVwNkQ5R1RkN2RUb0RiSzVFRnlsSWdiY21aa2RqcTd0NlRJbFR4U0hkQWkxSTZGTjd4MHgweDhYRlczTDM3MFVQSlFNVWtiUEtVak56NllNcTNWN25tZzE?oc=5"
-    },
-    {
-      "title": "洩露錄音稱人類「愚蠢」並使用侮辱性言辭 Meta AI主管致歉",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQNHM1bDVXZmd5TkNWYjByWDNfSk83VTQxbTh4Y3prckFRejZvc0c5eTZGc3ZsV01oU3d4QW1JcmRXQWFocEZDNTlFV2NBbVFrNmtjZ1FCeklKY05MMGM0enNiYUE0WFXSAWxBVV95cUxOakpJaG9XX1ZPRUtqNHFZSnQzSzJMWEFEeGJKZ1FDaHhfd3FWSkw5ZDctbjBpM0QtVHhTX3JvY3Foczg2Z2dVSzdET2MxM3huaXhKM19IOTBjZW04NnV5RTZfdzZsTklicnVUNkE?oc=5"
-    },
-    {
-      "title": "「人類真愚蠢」 Meta AI負責人道歉了",
-      "source": "自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1adGI5UTJ2UXNrVm5wUFQwRGphbDdYeDJzcVJQSzdWbXJobVdLeGhEWWVieUxHbmlRTFhUaWExVzBaWFdEOUVZMjcwNE9UVVBwb0ZFSlVJZ1lNNmNxbWxn0gFkQVVfeXFMTTRHbjhyYXplMW5vbEVQU05TaGxtMHlKS3F4ZE92XzdXVldCMUNxX1k3ckIxeDdjQUJodVdXaFloZjRUTl84ZGplakRNbnpKUUVCTUdWWVZvRFBUZ3lQNEprZm9PNQ?oc=5"
-    },
-    {
-      "title": "最高法：人工智能系统不能作为专利法意义上的发明人",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iOURSMFZZb1Vvb1hFcWtJSnZUZS1WVXJCaGU4UnE0Z0tuODRQcXJwMmd0cW4xbkU3NkhFb0d4SW1hVTktckhZbEN1QTlzdXBSeVlaOWdjYl84Smx0RU1tY0c2UFZOUQ?oc=5"
-    },
-    {
-      "title": "Verizon執行長：人工智慧代理將需要各自的方案",
+      "title": "想確保你的商家資訊不會被人工智慧埋沒？AEO 專家提供 3 項建議",
       "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42azFUTWQ5RFVBVE1qSjI0Vklwcml5ZmNYV2oyYW9OWEt6eWp4YkVvWGI1WU5fbDdPTzBxWDRTVVVWdE1pVjVkYXlMMl9ZQVNkUkpacnd3VQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZU55ZEVCYVc3RnBjNTlMTzZvR1FscmVLX1dTbDI5NzJqQVFrOHdYemh2SkV3VGJlaEVUMXlnbGp3SmJYR0JsUFRUQ1ViWjZlcFpLSG4zbw?oc=5"
     },
     {
-      "title": "SpaceX和特斯拉據悉已無法使用人工智能公司Anthropic的AI模型",
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVFR2S1gyNDhUOFlUZTZqVTVhTk03OXhuaFdrTFNuMWE1OVdlakhSYTNOXzA1RHhObGxHM1RILURQVWwyNFVieFBpVm1Cam1WTmJuLThVSUh4MGlXRGtlc3o2WDBtOG1oWUY2djZibThxVjF2NHNYeFdRNWRzUENtdS1sejZfVEFpcnc?oc=5"
-    },
-    {
-      "title": "寫給 AI 代理時代的兩條安全之路：Rattle 與 Blood 誰更適合未來？",
-      "source": "vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93V0hMX2RpYU5ULXRfbXlkTmpmZmFZcHh4ZVJlTDdpYWZFMEFEVFo3V2JNeG1WdVZVbl9LNmtMNHUzX010Sk45N1doLU5zdUVJTFJpOFZnaldmNENnaWfSAWNBVV95cUxOSnFGcV9mZGNlR05yYm1xN2hZTzZvdHluS1gzYUdHRHZmV3Y3SEtmUGNXLU1GQ1RkNFh3WjFMV1RDMjkyYzEtVzJmOUZYZkdvQ1VNOGxtd3AzRjFycFQtSHlkWlU?oc=5"
-    },
-    {
-      "title": "AI進展太快！美國政府再次敦促企業加快向後量子密碼遷移",
-      "source": "群益期貨",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVUhkX2stNkdJQXRPWFdNalNZTzZESHRnZzFlbEptcTV6WUh4enRUcmJ4U0NVWUxaQmJyM1BYVmdpMHBIOHN2cFlaVmFNMWt3cmZWaTY4NmxjM3pYWkRRNVpyQnJ6ZHJ6eHZFc1RlTjc5dUVxSW1MdTlLYTQ4bDJsUWJRVy0wS2QwNm1leDlYaw?oc=5"
-    },
-    {
-      "title": "谷歌也遭黑客攻破……先進人工智能模型“傑米奈4”代碼被竊取| 東亞日報",
+      "title": "“人工智能切爾諾貝利”初現端倪……政府和企業做好準備了嗎？",
       "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sTmJUQXZEMzk5Vk04RE1rSEJzeGY3cFBrSGxyQjU5OUpXVGVGenBfMWkzWkRqNUM2cU5famlESGJ5dGZTMzZ4ZEFQTUg2bEc2aWpLRElid0NKQmltOXRGNUxxc2M1dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaTRKS2ZjT203cU9ERzk2bHNQcEx5TWotV05mNnRILWF1T3BoWmQ3aTRyWHJ6OUFKSHRMWVFKN1VSX2ZXeFhMX2NqOTBIdE15cUdBdXRUa2xjQjVNRmVpYkxDVjhpZw?oc=5"
     },
     {
-      "title": "AI會產生人類無法掌控的自我意識嗎？",
-      "source": "中國評論新聞",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DT1l6WXhseVBhSG5tZktkbUZzdnZqZ2p1MmsycXJwQU54bzdVQ21JUDczeW43b1Byc1BOakhCU05uVEpSWlRxcGIyd0xhZk94c1UwYUs4Sm15SXgtbE9wbWRB?oc=5"
-    },
-    {
-      "title": "多因素致AI發展放緩 投資者面臨動盪2027年",
-      "source": "大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZkxJNFNIdlhJRVMyX3NkUmJFeVlGNFBtelI0VjFJT1F0aWFScmZ4dnZxRGxybEVSZERwQVI0d0NvZTBtZ043emdaWl9PeXhSLWxDVEJiYWdiTTREMTRBaTBB0gFnQVVfeXFMTlk3SG5qYTRoaktGUjltNHloeUNtVXA1ZVJiay0xcFdBVUZvbDFpSUQ5WTBQLVJHZHRXaUdoN00tT2hjY095eWNuVkYyWnpZVHplTGRFOGNaaEw3a1UwRWFFQ0xERW9QZw?oc=5"
-    },
-    {
-      "title": "科技股因人工智能擔憂加劇而下跌，美股連續第三日走低",
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeWdCdmVRZW1Na1J0bVhrR3Q1U1VjX1dpNGF0WFp2cExsdVdzcUJIR0hKMW5oYmlSb3ZzQjZYR2llUGxRS3ptbS0wQlZLMzhWaXRua1NYNXQ3aER6VGh6TWVMQ3diYTUxU1o3UHlUdElYRGJJQlJtZ004bzZ3RGZiM1YxNXZ1akZlbXdhWWdRSEdfNkJOcFdSbU9iNA?oc=5"
-    },
-    {
-      "title": "中國公布《反間諜法實施條例》 納入人工智能、無人機及宗教活動 明年2月實施",
+      "title": "健康時間 - 人工智能給健康建議，真的可靠嗎？",
       "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNcV8xbEJROC03WXd0cmt4S1NSaFA4M0ZMcVpOWHNjNjAzdjE4Z290SnFieC1wM3Q4T2FFUUgxNnN3ajAxZlJNQk9GTmVrX1RJdTJFd3pJTWloSFQxY2l1VF9uUVAyMEphcW1hNzh0OWJmNVdJRVBBbVVodUFqRFNQUGRpdGxtUUZsWmVNUXBjR2FjT1pvSUtZeXdKX0x3R0c1bkJleU1GazBWYWtkdTk1UUFKMmwxYmpJRDBhOGZNazVOMGtyM1V5d05TR3NJRXFTTTJka3MtRGlCMTZQV1V2UFRnTm14T05IajRsbXM5ZHZHTkxCU0NOYzFfUkYtSGZQMkJ6MHhwWkFuM1Baa3Z0T2M5M1dKa0tIbDdDeXBkVGVKUVlGdG1kdkU5SDJXYVNJVzZSSTB3UlA5MDc4V0QxaWQzUUtta1BFNzhOVk9FZXBBMF9SRXdyS1p0UzVjVzd6OGRCa3ktd1RpRU0tOVJOTlNfeDNnZjBHb0JHZ2I1cTFrc1dBRnNIMjZnRWR2NHFkWlhiVGg0NEY5eHlkUjdWaTVJWXF2d0k5NEZnd0Q4b3ZvSnBBUUFVTGdRVXp2OHRDaThFdUI0R3pGVk42MU1SNzdKR09jdjhGV0E?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPNk5fc05fTmdvZS1RQnJGZXROQ1A4NDFQdXhyZS1rNGZXS0REcXYwOV9zN015bUJucTlFdUZMN2d1ZWFHa042UWlMMUpPYXh4SFJjZ2lQV2xJc3JRZkI3UHBPNjNaaVh5d2NVUVllbmhHWTFyOVk5cnRsaVZxaVFaMWNYWUJzVHZ5M25pUkV5R2FwNUdFa2FSeFdldG15UUY5X3A5NlZ2RlE4NVMxQWxNOFRpLU9xS21NVEcwSXZlNDRFYVV6SmhWS0JZakNzLTNsdkVuS1UyRW5ScjhTazJyRWRNT2pGeUE2Qy1qaVdYT1N4SGVMWElPeDRRMjc1RTNsYkJEZUlMa1BFbWFUNW5MZGlHMFpQOUxxSTkxaXljY0s0MlpDaGpwQzNpS0tzTUtDWmRkNDVGZ2o2LUk2TS1abjQ5MG9lQlIzZGJKUU1QeWpmYjF2bmdmbzFieGs?oc=5"
     },
     {
-      "title": "中環智算(01735.HK)與復旦金融合作 擬設立人工智能中心",
-      "source": "AASTOCKS.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPejFuNHd4RkQ3ajdKWk44eGd6dU15ejBWWE9WNUR3NkpfTkdXOEJDMGFzS1k4NV8weHdkSzFYMm8yajRON1hUWUZxTmRFcDlCelVGa3BpTENjVDktZmpmQm5VRHk0dGNMUjRBVktuTGc?oc=5"
+      "title": "印尼人工智能發展：數據中心以外的商機| 香港貿易發展局經貿研究",
+      "source": "HKTDC Research",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nZS1GbVBtMkppdm1BbW5yYnNqZ01wNWJacUdtbVpUTDFkcTktRmliY2pXR1ZvZl84QkI5SlNRaEZyaks1R3o0dDFQdHJrdHJUY0RzcnZoa2sxR0plNTNXWkhn?oc=5"
     },
     {
-      "title": "認識 Meta 首席人工智慧長汪滔必知的 6 件事",
+      "title": "人工智能奇點已至？Anthropic 聯合創辦人稱 AI 已超越人類、業界憂遞迴自我改進失控",
+      "source": "電腦廣場",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc09qbzFJY1I3Um1BdjVaTGUtZXRsWXN5OUhaTWswbG5nbFpfUjZlZzlzVkFwVWZNNkJOUGQzUTRENHZ0U0kwU0hGdTUyTWRabE42QWY5d2V2UEhYUFpqcEd1Xy1ITklQRFhGOWpzYzk5bEFlRHBZOXI2enEzSzk3M1NIY2I0aGFzc0g2ZVB4Zi16dFM2NmgtYloyUjYxaXVkV0RYZkI4RQ?oc=5"
+    },
+    {
+      "title": "2026 AI 改變世界的 15 個瞬間",
+      "source": "鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04ZXdPWE5fSnRSNXA2VENKUnlzVm5fdmJ4RS1GU3l6UFlvOVN6S2ZHbnFEa19XcWRieXMwN0hHeE41MkN4b2gxOHZuakJIQVU?oc=5"
+    },
+    {
+      "title": "中方：人工智能不是少數國家和企業的專屬",
+      "source": "中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pajRnWGJSSVNjdHhOX3pVaXZFdjh4ZW1oRWMtM0wxeUp6WWNtcEM1UnVidHllSlBQQmkzb3FjazNUdzlQLXVndkVCWTcxYlRSeWxoX2F3N2U0cHVTVzhEanVR?oc=5"
+    },
+    {
+      "title": "泉州泉港區舉辦“人工智能+”產業對接專場活動",
+      "source": "人民网-福建频道",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50VGhtVzQxYjFYU051YmYtb1NpM21hWlhtOTZRYWxqWFo4a1BMM1NzeUU0enpPM2ZmQ3dMeG9tM2pMSGJ6aEN4ZG9mSDk5Rk42Y2ppdTdvOWExaVU0dmh2VzNLalNSRjdYN3lFNk8ycDI?oc=5"
+    },
+    {
+      "title": "AI 時代的殘酷真相：當工作越來越「速成」，你的下一個工作是什麼？",
+      "source": "vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0R1lkTHhEVzJIdnV5YWM2Q21TWFVZMi1iTXdGTUpYUHZPZkZwd3ZKdGNDaDJyU2xUQmlhMy10SFFjaTFsMmFROEhIZnppU3ZrdmtsNjFQaGtOTHU1alHSAWNBVV95cUxNT1JhNXVsSXFDX29kNXNRN19zeVExNlo1MWRSOXBfNDhUR0dEQkpPOWJyTHA4SFl2VGVKYkVFMUhrTFd1Q1dDOWhYSElEV2R4b0podW5OSWJnay1EdVY2VDdROGc?oc=5"
+    },
+    {
+      "title": "谷歌確認兩款人工智能模型代碼被盜",
+      "source": "風火輪傳媒有限公司",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fTURCX29YUW53WHFGM1VPcHNnLWYwMUx2Rk1jXzQtbVpZTGJvUndCa284bTlxTFl1UFZnSGRvcUM2ZGI2cTVKWDlzX0ppVjJhWGFsREpDUDdYY2Q1X3dQLThqZnRUbkcxVkFIOGlha3hLQ1lC?oc=5"
+    },
+    {
+      "title": "ai 取代誰都取代不了動畫師｜論壇",
+      "source": "香港01",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV0F2d1pyV1R1U3J4ZmZuS0RUdzduZlpRYjFHSUhBckNTRHJhal9lRkNNMERKbzlsb04wa1NrdGJBU1pZX0VCWlhNZ2NjMzI0U0lpTnZacHFIVWJwQ0xLU0liaTdGWjhTS2E1dGdZVEFoRnlJUGRXalJJa2pielJxN3BVMC13a0JYc21rcThOWXhiRUlpOTYxdDBBNm5LVjdPRHc1MDVqZGdwd3V6bUh6RTlwdDZWR3A3TlRGemdqclFfZ0Z5QzJWWkwxN2paODl4NzJqRjlvY3dRUjNWdFI2cEJfaEZ5ZkJ3RVZBeTkxeURSb2dtRE1aRGd1RENvWFcybGc?oc=5"
+    },
+    {
+      "title": "美聯儲說2027年還要加息兩到三次，但AI有可能把計劃打亂",
+      "source": "群益期貨",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTFvWmhYTVdqVVU0R2RkeDZIVzZzSmFkZmtpZmdIVU1hd05wZTZ1N0xuWEF3SlJkZURZZ3NTTjhfN3N2Q3BPUURIaW1jSVhnb1dFRml3aWhjSXA0djhjczcwcVJCeG93T1VKdWwtc1ZXdzRMdk44LUZMZHNOZXFkNFBpOFJLaWlwSUJPVHZCaw?oc=5"
+    },
+    {
+      "title": "AI代理人被破防，從抗拒到遵從指令攻擊有漏洞的Microsoft Exchange伺服器",
+      "source": "iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9naW1GMTRRdVY2QVdpdTNmNGg1a2VVWUlDdHZ4b0dQVGN5RGxScHE2Y3ozR3FFbGtPTkFxU0ZyVEtNcE1wYjBDMzVyTDBNUQ?oc=5"
+    },
+    {
+      "title": "擔心網路攻擊、資料中心和人工智慧嗎？聯準會也是如此。",
       "source": "Business Insider Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05UUFPS3E4cTFtUTFZMWVXbmdEMzItNjRweDM5QXM2YUNfWFIzdmVrU1IwQjVudzVBNmk0TW5iWGkyRC10cDg2XzRQa2hhU2NTNnV3M3k2cw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIazN0ZGR2S3RhMFNxR3VzRTNTOHdkUDVtRy13c3JpaDcwbmRwaWFHQ2hZTEcwand4a2s3NDU0RmZVQWJXMjRoTkNpQkduYzJ6X3lhbVlxVQ?oc=5"
+    },
+    {
+      "title": "2026年的關鍵詞：戰爭、氣候災害與AI，全球在不確定性中迎接2027年",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNbGJ3QTVvZHhCUjVZekJNUUpyeXpha2dTTEs4NWp3aTNJUjk5bmM4bFh1V0lPTy1rb0FTcGJXR19JYVpZZnBPcXJVeVZkeG9hWWNsOXhTN3ZRSlB3eEZSR3FxTG0xbEhzRGtZdWF5emg3cGlMTUx4UDRtcVpiTjYtV3A3WVZYN2hsWVVzZ3ZCRjZJdUczcUdFVWFLZzBPQjk0UnR3eHJvM083WlBmNjBBVE80aGdBMnJwYnY3N3VaajlCTXI1bVBENXhMSWZTc2UxNFU0VUJOdGRtZ1JvdnNEREF5Z1JicjZBVG9teHktMDhMR05yaVJvU1hhU291WTQ5MHRTQzNsUVZybHQ0RXlEc3J6OVZHejdEZVF5MWR1S1llX3phQWpOX1c1RGR2cUpsVWdncVlKTHRFZjd1SXdPcWwzNWJmQkJUb0VEVkd6RWNsbUpET3hPQktTSERMdEpyVk1tU3hhdEZQbmFfeWk2SHZiOHFiVlp1QXZLajN2ZWlZajloR2U0YlV1czBNSjg?oc=5"
     }
   ]
 }
